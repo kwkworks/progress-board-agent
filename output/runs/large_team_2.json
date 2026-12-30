@@ -1,0 +1,1253 @@
+{
+ "kind": "team",
+ "base": "work",
+ "paths": [
+  "03_06.실습_회의 받아쓰기",
+  "04.프롬프트 엔지니어링",
+  "06.에이전트 팀 꾸리기",
+  "해커톤/office-reset",
+  "해커톤/stretch-content-candidates"
+ ],
+ "tasks": [
+  {
+   "name": "회의 받아쓰기 실습",
+   "path": "03_06.실습_회의 받아쓰기",
+   "criterion": "공통 단계",
+   "plan_doc": "",
+   "brief": "받아쓰기·실시간 전사 도구와 생성된 회의록/실습 결과를 확인해, 구현 및 실습 산출물의 진행 상태를 판단하세요. 체크리스트와 결과 정리 문서는 참고하되 완료 기준 문서로 간주하지 마세요."
+  },
+  {
+   "name": "컨텍스트 엔지니어링 과제",
+   "path": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+   "criterion": "공통 단계",
+   "plan_doc": "",
+   "brief": "과제 폴더의 실제 작업 산출물과 my-work-practice 하위 내용을 확인해 과제 진행도를 평가하세요. README는 설명 문서이므로 공통 단계 기준으로 판단하세요."
+  },
+  {
+   "name": "Marvel Link Agent",
+   "path": "06.에이전트 팀 꾸리기/marvel-link-agent",
+   "criterion": "계획",
+   "plan_doc": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+   "brief": "PRD의 요구사항과 현재 코드·설정·검증/보고 산출물을 대조하여 구현 완료도와 남은 요구사항을 판정하세요. REPORT.md는 진행 증거로 함께 확인하세요."
+  },
+  {
+   "name": "Movie Combo Agent",
+   "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+   "criterion": "계획",
+   "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+   "brief": "PRD를 완료 기준으로 삼아 그래프 구성, 애플리케이션 코드, 의존성 및 시각화 등 프로젝트 산출물이 요구사항을 얼마나 충족하는지 평가하세요."
+  },
+  {
+   "name": "Office Reset",
+   "path": "해커톤/office-reset",
+   "criterion": "계획",
+   "plan_doc": "해커톤/office-reset/PRD.md",
+   "brief": "PRD를 중심으로 TECH_SPEC, WORK_UNITS 및 src 구현물을 대조하세요. 제품 기능, 화면/자산, 테스트 또는 배포 준비 상태를 근거로 진행도를 판단하세요."
+  },
+  {
+   "name": "스트레칭 콘텐츠 후보",
+   "path": "해커톤/stretch-content-candidates",
+   "criterion": "공통 단계",
+   "plan_doc": "",
+   "brief": "동작별 명세, 후보표, 루틴 흐름 결정사항, JSON 데이터가 서로 일관되며 실제 콘텐츠 후보 선정 산출물로 갖춰졌는지 확인해 진행도를 평가하세요. README는 설명용으로만 참고하세요."
+  }
+ ],
+ "skipped": "04.프롬프트 엔지니어링 및 06.에이전트 팀 꾸리기 루트의 PDF·노트북·HTML·개별 메모는 강의 자료 또는 낱개 참고 자료라 프로젝트로 보지 않았습니다. 해커톤/office-reset의 docs·src·public 등은 독립 프로젝트가 아니라 office-reset 프로젝트의 하위 구성 요소이므로 분리하지 않았습니다.",
+ "results": [
+  {
+   "idx": 0,
+   "round": 1,
+   "order": "[프로젝트] 회의 받아쓰기 실습\n[폴더] 03_06.실습_회의 받아쓰기\n[기준] 공통 단계\n[계획 문서] 없음\n[지시] 받아쓰기·실시간 전사 도구와 생성된 회의록/실습 결과를 확인해, 구현 및 실습 산출물의 진행 상태를 판단하세요. 체크리스트와 결과 정리 문서는 참고하되 완료 기준 문서로 간주하지 마세요.\n[다른 워커가 맡은 프로젝트] 04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링, 06.에이전트 팀 꾸리기/marvel-link-agent, 06.에이전트 팀 꾸리기/movie-combo-agent, 해커톤/office-reset, 해커톤/stretch-content-candidates",
+   "report": {
+    "items": [
+     {
+      "name": "기획",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+      "quote": "학습자가 직접 하는 실습 = 07절 하나 (p17~22) — ✅ 거의 완료",
+      "note": "실습 범위와 세부 과제가 체크리스트로 정리되어 있고, 실제 녹음·정답 구간·비교 실험으로 이어진 결과물이 있다."
+     },
+     {
+      "name": "구현",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/live_transcribe.py",
+      "quote": "- transcripts/live/ 에 받아쓰기(.txt/.json)와 원본 소리(.wav)를 함께 저장한다",
+      "note": "파일 받아쓰기와 마이크·파일 기반 실시간 전사를 수행하는 도구가 구현되어 있으며 결과 저장 방식도 정의되어 있다."
+     },
+     {
+      "name": "실행 확인",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/runs_log.csv",
+      "quote": "20261112-162645,GPU_turbo,ref,models/turbo,cuda/float16,없음,False,자동,False,False,2.3,3.9,4,4.9,3.3,transcripts/exp/ref_GPU_turbo_turbo_cuda_20261112-162645.txt",
+      "note": "small·medium·turbo와 CPU·GPU, 전처리·프롬프트 조합을 실제 실행하고 추론 시간·CER·결과 파일을 기록했다."
+     },
+     {
+      "name": "문서",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/minutes/회의록_D_강의프롬프트_medium.md",
+      "quote": "# 회의록 D: 강의 프롬프트 + medium 받아쓰기",
+      "note": "생성된 회의록에 결정·할 일·미결 사항과 원본 시간 위치, 의심 구간이 정리되어 있고 별도 결과 정리 문서도 있다."
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "배포·공유·저장소 공개 등 외부 전달을 확인할 수 있는 흔적은 찾지 못했다."
+     }
+    ],
+    "next_steps": [
+     "사람 음성만으로 3~10분 회의를 다시 녹음해 실시간 전사 성능을 재측정한다.",
+     "사내 용어·제품 코드·영어 약어를 포함한 테스트를 추가한다.",
+     "실습 결과의 미완료 성찰 질문을 작성하고, 완성된 결과를 공유·제출할 위치를 정한다."
+    ],
+    "unverified": "실시간 창 프로그램을 실제 마이크로 실행한 전체 로그와 외부 제출·공유 여부는 파일 목록과 기록만으로 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "03_06.실습_회의 받아쓰기",
+     "chars": 621
+    },
+    {
+     "tool": "read_file",
+     "arg": "03_06.실습_회의 받아쓰기/live_transcribe.py",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "03_06.실습_회의 받아쓰기/transcribe.py",
+     "chars": 2625
+    },
+    {
+     "tool": "read_file",
+     "arg": "03_06.실습_회의 받아쓰기/실습결과_정리.md",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "03_06.실습_회의 받아쓰기/minutes/회의록_B_강의프롬프트_Claude.md",
+     "chars": 2585
+    },
+    {
+     "tool": "read_file",
+     "arg": "03_06.실습_회의 받아쓰기/runs_log.csv",
+     "chars": 3709
+    },
+    {
+     "tool": "read_file",
+     "arg": "03_06.실습_회의 받아쓰기/minutes/회의록_D_강의프롬프트_medium.md",
+     "chars": 2588
+    },
+    {
+     "tool": "read_file",
+     "arg": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+     "chars": 1807
+    }
+   ],
+   "tokens": 27293,
+   "start": 10.8,
+   "end": 28.2
+  },
+  {
+   "idx": 1,
+   "round": 1,
+   "order": "[프로젝트] 컨텍스트 엔지니어링 과제\n[폴더] 04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링\n[기준] 공통 단계\n[계획 문서] 없음\n[지시] 과제 폴더의 실제 작업 산출물과 my-work-practice 하위 내용을 확인해 과제 진행도를 평가하세요. README는 설명 문서이므로 공통 단계 기준으로 판단하세요.\n[다른 워커가 맡은 프로젝트] 03_06.실습_회의 받아쓰기, 06.에이전트 팀 꾸리기/marvel-link-agent, 06.에이전트 팀 꾸리기/movie-combo-agent, 해커톤/office-reset, 해커톤/stretch-content-candidates",
+   "report": {
+    "items": [
+     {
+      "name": "기획",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "확인 가능한 파일 목록에 별도의 기획서나 요구사항 정리 산출물이 없고, README는 설명 문서로만 취급해야 하므로 기획 완료를 입증할 결과물이 없다."
+     },
+     {
+      "name": "구현",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/rules/game-brief.md",
+      "quote": "- 항목은 \"핵심 재미 / 플레이 루프 / 위험 요소\" 3개만 쓴다.",
+      "note": "my-work-practice에 게임 기획 요약과 용어 설명을 위한 구체적인 규칙 파일이 작성되어 있고, 가이드 없는 비교 폴더에도 대응 산출물이 있다."
+     },
+     {
+      "name": "실행 확인",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "실행 결과, 테스트 기록, 생성된 답변 샘플 등 규칙이 실제로 적용됐음을 보여 주는 산출물을 확인하지 못했다."
+     },
+     {
+      "name": "문서",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+      "quote": "# 내 업무 안내판",
+      "note": "작업 공간의 사용 상황과 먼저 읽을 규칙 파일을 안내하는 문서가 존재한다."
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "배포, 공유, 저장소 공개 등 외부 전달 흔적을 확인하지 못했다."
+     }
+    ],
+    "next_steps": [
+     "규칙을 실제 요청에 적용한 결과 예시를 my-work-practice에 저장하기",
+     "가이드 적용 전후 실행 결과와 검증 기록 남기기",
+     "제출 또는 공유 위치와 일자를 기록하기"
+    ],
+    "unverified": "README.md는 도구에서 읽을 수 없어 내용과 제출 관련 안내 여부를 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+     "chars": 312
+    },
+    {
+     "tool": "read_file",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/README.md",
+     "chars": 51
+    },
+    {
+     "tool": "read_file",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/rules/game-brief.md",
+     "chars": 120
+    },
+    {
+     "tool": "read_file",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+     "chars": 269
+    },
+    {
+     "tool": "read_file",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/rules/term-explain.md",
+     "chars": 94
+    },
+    {
+     "tool": "read_file",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice-no-guide/rules/game-brief.md",
+     "chars": 104
+    },
+    {
+     "tool": "read_file",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice-no-guide/rules/term-explain.md",
+     "chars": 94
+    },
+    {
+     "tool": "search_text",
+     "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링 «과제»",
+     "chars": 11
+    }
+   ],
+   "tokens": 7376,
+   "start": 10.8,
+   "end": 29.3
+  },
+  {
+   "idx": 2,
+   "round": 1,
+   "order": "[프로젝트] Marvel Link Agent\n[폴더] 06.에이전트 팀 꾸리기/marvel-link-agent\n[기준] 계획\n[계획 문서] 06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md\n[지시] PRD의 요구사항과 현재 코드·설정·검증/보고 산출물을 대조하여 구현 완료도와 남은 요구사항을 판정하세요. REPORT.md는 진행 증거로 함께 확인하세요.\n[다른 워커가 맡은 프로젝트] 03_06.실습_회의 받아쓰기, 04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링, 06.에이전트 팀 꾸리기/movie-combo-agent, 해커톤/office-reset, 해커톤/stretch-content-candidates",
+   "report": {
+    "items": [
+     {
+      "name": "질문-답변 및 화면",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+      "quote": "st.dataframe([{\"주어\": bare(t[\"subject\"]), \"관계\": f\"{t['relation']} ({KO[t['relation']]})\", \"대상\": bare(t[\"object\"]),",
+      "note": "앱 코드가 답변 아래에 경로 그래프와 조회한 삼중항 표를 출력하도록 구현되어 있고 데모 캡처도 존재한다."
+     },
+     {
+      "name": "전후 그래프 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "인터랙티브 화면: `output/compare.html`을 내려받아 브라우저로 연다. 같은 폴더의 `graph_before.html`과 `graph_after.html`이 함께 있어야 한다.",
+      "note": "전후 인터랙티브 HTML과 비교 이미지·개수 변화가 output 및 보고서에 남아 있다."
+     },
+     {
+      "name": "8개 확인 문항과 판정",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "| | | | **정답 수** | **5/8** | **6/8** |",
+      "note": "8개 문항을 전후 에이전트에 실행한 결과와 오답 원인이 보고서 및 data/check_results.csv·judgments.csv에 기록되어 있다."
+     },
+     {
+      "name": "저장소·실행물·키 보호",
+      "status": "진행 중",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "`.env.example`을 `.env`로 복사하고 OpenAI 키를 적은 뒤 데모를 실행합니다.",
+      "note": "실행 코드·캡처·보고서는 폴더에 있으나, 공개 GitHub 저장소에 실제로 게시된 흔적과 API 키 부재는 로컬 파일 목록만으로 완전히 검증하지 못했다."
+     },
+     {
+      "name": "피어리뷰·요약·발표 문서",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "## 6. 데모와 회고",
+      "note": "피어리뷰에서 발견된 문제와 수정 내역을 보고서에 기록했고, docs 폴더에 피어리뷰·요약정리본·발표대본 파일이 존재한다."
+     }
+    ],
+    "next_steps": [
+     "공개 GitHub 저장소 URL 또는 커밋 흔적을 확인해 제출 요건을 확정한다.",
+     "감독 관계를 유지하면서 일반 경로에는 쓰지 않는 방식으로 보완한다.",
+     "문서에 없는 등장 약 10%를 추가 자료로 보강하고 확인 문항을 재실행한다."
+    ],
+    "unverified": "공개 GitHub 게시 여부와 API 키가 실제로 포함되지 않았는지는 로컬 목록과 읽은 문서만으로 완전히 검증하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent",
+     "chars": 1798
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/agent.py",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md (6000자부터)",
+     "chars": 1843
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md (6000자부터)",
+     "chars": 1758
+    },
+    {
+     "tool": "search_text",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent «정답»",
+     "chars": 4056
+    }
+   ],
+   "tokens": 35702,
+   "start": 10.8,
+   "end": 33.1
+  },
+  {
+   "idx": 3,
+   "round": 1,
+   "order": "[프로젝트] Movie Combo Agent\n[폴더] 06.에이전트 팀 꾸리기/movie-combo-agent\n[기준] 계획\n[계획 문서] 06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md\n[지시] PRD를 완료 기준으로 삼아 그래프 구성, 애플리케이션 코드, 의존성 및 시각화 등 프로젝트 산출물이 요구사항을 얼마나 충족하는지 평가하세요.\n[다른 워커가 맡은 프로젝트] 03_06.실습_회의 받아쓰기, 04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링, 06.에이전트 팀 꾸리기/marvel-link-agent, 해커톤/office-reset, 해커톤/stretch-content-candidates",
+   "report": {
+    "items": [
+     {
+      "name": "질의부터 답변까지 에이전트 실행",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 질문을 넣으면 조회부터 답변까지 오류 없이 돌고, 화면에 삼중항이나 경로가 보인다.",
+      "note": "폴더에 LangGraph/OpenAI 에이전트나 질문 입력 애플리케이션 코드가 없고, 확인되는 코드는 그래프 생성과 시각화 코드뿐이다."
+     },
+     {
+      "name": "전후 그래프 인터랙티브 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/visualize.py",
+      "quote": "바꾸기 전과 후의 그래프를 같은 조건으로 그려 비교한다.",
+      "note": "graph_before.json·graph_after.json과 output/compare.html, graph_before.html, graph_after.html이 있으며, 시각화 코드가 동일 조건의 전후 비교와 인터랙티브 HTML 생성을 구현한다."
+     },
+     {
+      "name": "확인 문항 8건 검증",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 문항 8건을 전후 에이전트에 넣어 직접 판정하고, 틀린 원인을 적었다.",
+      "note": "8건의 전후 에이전트 실행 결과나 판정·오류 원인 기록 파일을 찾지 못했다."
+     },
+     {
+      "name": "GitHub REPORT 및 키 제외 제출",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] GitHub 저장소에 실행 코드와 화면 캡처가 담긴 `REPORT.md`가 있고, API 키는 없다.",
+      "note": "실행 코드·시각화 산출물은 있으나 REPORT.md와 GitHub 제출 흔적은 확인되지 않았다."
+     },
+     {
+      "name": "피어리뷰·요약·발표 대본",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 피어리뷰 초안, 요약정리본, 발표 대본을 만들었다.",
+      "note": "해당 문서 산출물이 폴더 목록에 없다."
+     }
+    ],
+    "next_steps": [
+     "LangGraph 기반 질문 해석·조회·답변 코드와 Streamlit 데모를 추가하고 실제 질의 실행을 확인하기",
+     "8개 확인 문항의 전후 결과·오류 원인을 기록한 검증 문서 만들기",
+     "REPORT.md, 피어리뷰·요약·발표 문서를 작성해 저장소 제출 준비하기"
+    ],
+    "unverified": "graph_before.json·graph_after.json의 실제 내부 개수와 코드 실행 재현은 파일을 직접 읽어 검증하지 못했다. 에이전트·화면·보고서가 다른 경로에 있는지도 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent",
+     "chars": 1220
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+     "chars": 3838
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/visualize.py",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/build_graph.py",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/requirements.txt",
+     "chars": 27
+    },
+    {
+     "tool": "search_text",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent «REPORT.md»",
+     "chars": 106
+    },
+    {
+     "tool": "search_text",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent «streamlit»",
+     "chars": 110
+    },
+    {
+     "tool": "search_text",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent «langgraph»",
+     "chars": 65
+    }
+   ],
+   "tokens": 19706,
+   "start": 10.8,
+   "end": 29.2
+  },
+  {
+   "idx": 4,
+   "round": 1,
+   "order": "[프로젝트] Office Reset\n[폴더] 해커톤/office-reset\n[기준] 계획\n[계획 문서] 해커톤/office-reset/PRD.md\n[지시] PRD를 중심으로 TECH_SPEC, WORK_UNITS 및 src 구현물을 대조하세요. 제품 기능, 화면/자산, 테스트 또는 배포 준비 상태를 근거로 진행도를 판단하세요.\n[다른 워커가 맡은 프로젝트] 03_06.실습_회의 받아쓰기, 04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링, 06.에이전트 팀 꾸리기/marvel-link-agent, 06.에이전트 팀 꾸리기/movie-combo-agent, 해커톤/stretch-content-candidates",
+   "report": {
+    "items": [
+     {
+      "name": "온보딩·설정 저장",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/src/App.jsx",
+      "quote": "const [settings] = useSettings()",
+      "note": "온보딩 화면과 설정 훅이 앱에 연결된 것은 확인되지만 알림 동의·주기·사운드 저장이 요구대로 모두 동작하는지는 확인하지 못했다."
+     },
+     {
+      "name": "업무 타이머·스트레칭 알림",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/src/App.jsx",
+      "quote": "useAlertScheduler()",
+      "note": "앱 전역에 알림 스케줄러와 알림 배너가 연결되어 있으나 TECH_SPEC의 브라우저·OS 알림 검증은 아직 미실시로 적혀 있다."
+     },
+     {
+      "name": "부위별 스트레칭 루틴",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "const [plan] = useState(() => planRoutine(data.stretches, ROUTINE_MOVE_COUNT))",
+      "note": "스트레칭 데이터에서 루틴을 계획하고 동작 수를 적용하는 실제 화면 구현이 확인된다."
+     },
+     {
+      "name": "동작 영상·5초 카운트·수동 전환",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "// 흐름: (알림으로 들어오면 큰 시작 버튼) → 동작 ROUTINE_MOVE_COUNT개(영상이 한 바퀴 돌고 음성이 끝나면 5초 카운트, \"다음\" 버튼)",
+      "note": "영상, 음성 종료·영상 루프 신호 뒤 카운트 시작과 다음 버튼 흐름이 구현물에 명시되고 연결되어 있다."
+     },
+     {
+      "name": "마지막 호흡 루틴",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "const BREATH_TOTAL_SECONDS = BREATH_COUNT * BREATH_CYCLE_SECONDS",
+      "note": "스트레칭 마지막 단계의 호흡 횟수와 들숨·날숨 시간을 설정해 호흡 화면 흐름을 구현했다."
+     },
+     {
+      "name": "하루 완성 기록·배지",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "recordRoutine({",
+      "note": "루틴 완료 시 완료 정보와 호흡 횟수를 기록 함수에 전달하는 실제 연결이 확인된다."
+     },
+     {
+      "name": "빡침 버튼·명상 화면",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Calm.jsx",
+      "quote": "const CALM_BREATH_COUNT = 3",
+      "note": "자연 배경 자산, 호흡 안내, 배경음 훅, 복귀 버튼과 명상 기록을 포함한 Calm 화면이 구현되어 있다."
+     },
+     {
+      "name": "개인 통계·테스트·배포 준비",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "| 배포 | ○○ | `chore/deploy` | 배포 설정 (공통 파일이라 팀 합의 후) | HTTPS 주소에서 작동 | 완료 (2026-11-25, Vercel). 주소: https://office-reset-seven.vercel.app . `main`에 병합되면 자동으로 다시 배포된다. 공통 파일(`vite.config.js`, `package.json` 등)은 바꾸지 않았다. |",
+      "note": "Vercel 배포 흔적과 Stats 화면 파일은 있으나 테스트·최종 통합 점검 책임자가 미지정이고 빌드·린트 실행 결과는 확인하지 못했다."
+     }
+    ],
+    "next_steps": [
+     "npm run build와 npm run lint를 실행해 배포 전 오류를 확인한다.",
+     "TECH_SPEC의 미실시로 남은 타이머·브라우저 알림 및 영상 재생 검증을 수행하고 결과를 문서에 반영한다.",
+     "완료·통계 화면 작업을 병합하고 테스트·발표·제출 최종 책임자와 점검 결과를 기록한다."
+    ],
+    "unverified": "실행 명령을 수행할 수 없어 실제 화면 이동, 브라우저 저장 지속성, OS 알림 권한 거부 동작, 모바일·PC 반응형, 영상·음성 재생, 배지 중복 방지 및 통계 표시를 직접 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "해커톤/office-reset",
+     "chars": 3349
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/PRD.md",
+     "chars": 3751
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/TECH_SPEC.md",
+     "chars": 2425
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/WORK_UNITS.md",
+     "chars": 4838
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/README.md",
+     "chars": 1918
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/src/App.jsx",
+     "chars": 1375
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/src/pages/Stretch.jsx",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/src/pages/Calm.jsx",
+     "chars": 5883
+    }
+   ],
+   "tokens": 27713,
+   "start": 10.8,
+   "end": 30.3
+  },
+  {
+   "idx": 5,
+   "round": 1,
+   "order": "[프로젝트] 스트레칭 콘텐츠 후보\n[폴더] 해커톤/stretch-content-candidates\n[기준] 공통 단계\n[계획 문서] 없음\n[지시] 동작별 명세, 후보표, 루틴 흐름 결정사항, JSON 데이터가 서로 일관되며 실제 콘텐츠 후보 선정 산출물로 갖춰졌는지 확인해 진행도를 평가하세요. README는 설명용으로만 참고하세요.\n[다른 워커가 맡은 프로젝트] 03_06.실습_회의 받아쓰기, 04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링, 06.에이전트 팀 꾸리기/marvel-link-agent, 06.에이전트 팀 꾸리기/movie-combo-agent, 해커톤/office-reset",
+   "report": {
+    "items": [
+     {
+      "name": "기획",
+      "status": "끝남",
+      "evidence_file": "해커톤/stretch-content-candidates/루틴_흐름_결정사항.md",
+      "quote": "# 루틴 화면 흐름 결정사항 (○○ 파트)",
+      "note": "후보 선정과 루틴 구성, 호흡, 동작 전환 등 핵심 방향을 별도 결정사항 문서로 정리했다."
+     },
+     {
+      "name": "구현",
+      "status": "진행 중",
+      "evidence_file": "해커톤/stretch-content-candidates/stretches.json",
+      "quote": "  \"_comment\": \"스트레칭 동작 데이터 (○○ 담당). 1차 12개(status active), 예비 4개(status reserve). 프롬프트는 포함하지 않음. 영상 파일명은 id + .mp4\",",
+      "note": "JSON 산출물과 부위별 명세는 있으나 후보표의 최종 16개(N1~N4, S2~S5, W1·W2·W4·W5, L1~L4)와 JSON의 12개 active·4개 reserve 체계 및 ID가 완전히 일치하는지 정리되지 않았다."
+     },
+     {
+      "name": "실행 확인",
+      "status": "안 함",
+      "evidence_file": "해커톤/stretch-content-candidates/동작_명세_목_AI용.md",
+      "quote": "**주의: 각도와 시간 값은 AI가 정한 시작값(추정)이다.**",
+      "note": "실제 3D 영상이나 샘플 생성·검증 결과가 없고, 각도와 시간도 샘플 후 조정하도록 남아 있어 실행 확인 흔적을 확인하지 못했다."
+     },
+     {
+      "name": "문서",
+      "status": "진행 중",
+      "evidence_file": "해커톤/stretch-content-candidates/스트레칭_동작_후보표.md",
+      "quote": "# 스트레칭 동작 후보표 (초안)",
+      "note": "후보표, 부위별 AI 명세, 루틴 결정사항, JSON까지 문서화되어 있으나 후보표의 16개 확정안과 JSON의 active/reserve 구분 및 루틴의 12개 결정안이 서로 충돌한다."
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "배포, 공유, 저장소 공개 등 외부 전달을 입증하는 파일이나 기록은 확인하지 못했다."
+     }
+    ],
+    "next_steps": [
+     "후보표의 16개 최종 ID와 JSON의 active/reserve 및 각 명세 ID를 하나의 매핑표로 통일한다.",
+     "루틴을 12개 기준으로 유지할지 16개 기준으로 변경할지 결정하고 루틴 결정사항과 JSON을 갱신한다.",
+     "최소 1개씩 3D 샘플 영상을 생성해 카운트·자세·좌우 반전·주의 문구를 실행 확인한다."
+    ],
+    "unverified": "stretches.json의 6,000자 이후에 있는 reserve 항목과 전체 ID 목록은 도구 출력 제한으로 직접 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "해커톤/stretch-content-candidates",
+     "chars": 244
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/stretch-content-candidates/스트레칭_동작_후보표.md",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/stretch-content-candidates/루틴_흐름_결정사항.md",
+     "chars": 1174
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/stretch-content-candidates/stretches.json",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/stretch-content-candidates/동작_명세_목_AI용.md",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/stretch-content-candidates/동작_명세_손목_AI용.md",
+     "chars": 5608
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/stretch-content-candidates/동작_명세_어깨_AI용.md",
+     "chars": 5500
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/stretch-content-candidates/동작_명세_허리_AI용.md",
+     "chars": 5843
+    }
+   ],
+   "tokens": 20855,
+   "start": 10.8,
+   "end": 30.1
+  },
+  {
+   "idx": 4,
+   "round": 2,
+   "order": "[프로젝트] Office Reset\n[폴더] 해커톤/office-reset\n[기준] 계획\n[계획 문서] 해커톤/office-reset/PRD.md\n[지시] PRD를 중심으로 TECH_SPEC, WORK_UNITS 및 src 구현물을 대조하세요. 제품 기능, 화면/자산, 테스트 또는 배포 준비 상태를 근거로 진행도를 판단하세요.\n[다른 워커가 맡은 프로젝트] 03_06.실습_회의 받아쓰기, 04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링, 06.에이전트 팀 꾸리기/marvel-link-agent, 06.에이전트 팀 꾸리기/movie-combo-agent, 해커톤/stretch-content-candidates\n\n[다시 맡기는 이유]\n- «개인 통계·테스트·배포 준비» 인용한 문장이 파일에 없음: | 배포 | ○○ | `chore/deploy` | 배포 설정 (공통 파일이라 팀 합의 후) | HTTPS\n문제가 된 항목만 다시 확인하고, 나머지는 그대로 두어 항목표 전체를 낸다.\n[이전 결과]\n{'items': [{'name': '온보딩·설정 저장', 'status': '진행 중', 'evidence_file': '해커톤/office-reset/src/App.jsx', 'quote': 'const [settings] = useSettings()', 'note': '온보딩 화면과 설정 훅이 앱에 연결된 것은 확인되지만 알림 동의·주기·사운드 저장이 요구대로 모두 동작하는지는 확인하지 못했다.'}, {'name': '업무 타이머·스트레칭 알림', 'status': '진행 중', 'evidence_file': '해커톤/office-reset/src/App.jsx', 'quote': 'useAlertScheduler()', 'note': '앱 전역에 알림 스케줄러와 알림 배너가 연결되어 있으나 TECH_SPEC의 브라우저·OS 알림 검증은 아직 미실시로 적혀 있다.'}, {'name': '부위별 스트레칭 루틴', 'status': '끝남', 'evidence_file': '해커톤/office-reset/src/pages/Stretch.jsx', 'quote': 'const [plan] = useState(() => planRoutine(data.stretches, ROUTINE_MOVE_COUNT))', 'note': '스트레칭 데이터에서 루틴을 계획하고 동작 수를 적용하는 실제 화면 구현이 확인된다.'}, {'name': '동작 영상·5초 카운트·수동 전환', 'status': '끝남', 'evidence_file': '해커톤/office-reset/src/pages/Stretch.jsx', 'quote': '// 흐름: (알림으로 들어오면 큰 시작 버튼) → 동작 ROUTINE_MOVE_COUNT개(영상이 한 바퀴 돌고 음성이 끝나면 5초 카운트, \"다음\" 버튼)', 'note': '영상, 음성 종료·영상 루프 신호 뒤 카운트 시작과 다음 버튼 흐름이 구현물에 명시되고 연결되어 있다.'}, {'name': '마지막 호흡 루틴', 'status': '끝남', 'evidence_file': '해커톤/office-reset/src/pages/Stretch.jsx', 'quote': 'const BREATH_TOTAL_SECONDS = BREATH_COUNT * BREATH_CYCLE_SECONDS', 'note': '스트레칭 마지막 단계의 호흡 횟수와 들숨·날숨 시간을 설정해 호흡 화면 흐름을 구현했다.'}, {'name': '하루 완성 기록·배지', 'status': '끝남', 'evidence_file': '해커톤/office-reset/src/pages/Stretch.jsx', 'quote': 'recordRoutine({', 'note': '루틴 완료 시 완료 정보와 호흡 횟수를 기록 함수에 전달하는 실제 연결이 확인된다.'}, {'name': '빡침 버튼·명상 화면', 'status': '끝남', 'evidence_file': '해커톤/office-reset/src/pages/Calm.jsx', 'quote': 'const CALM_BREATH_COUNT = 3', 'note': '자연 배경 자산, 호흡 안내, 배경음 훅, 복귀 버튼과 명상 기록을 포함한 Calm 화면이 구현되어 있다.'}, {'name': '개인 통계·테스트·배포 준비', 'status': '진행 중', 'evidence_file': '해커톤/office-reset/WORK_UNITS.md', 'quote': '| 배포 | ○○ | `chore/deploy` | 배포 설정 (공통 파일이라 팀 합의 후) | HTTPS 주소에서 작동 | 완료 (2026-11-25, Vercel). 주소: https://office-reset-seven.vercel.app . `main`에 병합되면 자동으로 다시 배포된다. 공통 파일(`vite.config.js`, `package.json` 등)은 바꾸지 않았다. |', 'note': 'Vercel 배포 흔적과 Stats 화면 파일은 있으나 테스트·최종 통합 점검 책임자가 미지정이고 빌드·린트 실행 결과는 확인하지 못했다.'}], 'next_steps': ['npm run build와 npm run lint를 실행해 배포 전 오류를 확인한다.', 'TECH_SPEC의 미실시로 남은 타이머·브라우저 알림 및 영상 재생 검증을 수행하고 결과를 문서에 반영한다.', '완료·통계 화면 작업을 병합하고 테스트·발표·제출 최종 책임자와 점검 결과를 기록한다.'], 'unverified': '실행 명령을 수행할 수 없어 실제 화면 이동, 브라우저 저장 지속성, OS 알림 권한 거부 동작, 모바일·PC 반응형, 영상·음성 재생, 배지 중복 방지 및 통계 표시를 직접 확인하지 못했다.'}",
+   "report": {
+    "items": [
+     {
+      "name": "온보딩·설정 저장",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/src/App.jsx",
+      "quote": "const [settings] = useSettings()",
+      "note": "앱에서 설정 훅을 연결한 결과는 확인되지만 PRD의 온보딩 전체 흐름과 알림 동의·주기·사운드의 저장 지속성까지 모두 검증된 근거는 없다."
+     },
+     {
+      "name": "업무 타이머·스트레칭 알림",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/src/App.jsx",
+      "quote": "useAlertScheduler()",
+      "note": "알림 스케줄러가 앱에 연결되어 있으나 TECH_SPEC은 타이머와 브라우저·OS 알림을 미검증으로 기록하고 있다."
+     },
+     {
+      "name": "부위별 스트레칭 루틴",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "const [plan] = useState(() => planRoutine(data.stretches, ROUTINE_MOVE_COUNT))",
+      "note": "스트레칭 데이터에서 루틴을 구성하고 정해진 동작 수를 적용하는 실제 화면 구현이 확인된다."
+     },
+     {
+      "name": "동작 영상·5초 카운트·수동 전환",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "// 흐름: (알림으로 들어오면 큰 시작 버튼) → 동작 ROUTINE_MOVE_COUNT개(영상이 한 바퀴 돌고 음성이 끝나면 5초 카운트, \"다음\" 버튼)",
+      "note": "영상 루프·음성 종료 뒤 카운트와 다음 버튼으로 진행하는 흐름이 구현물에 명시되어 있다."
+     },
+     {
+      "name": "마지막 호흡 루틴",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "const BREATH_TOTAL_SECONDS = BREATH_COUNT * BREATH_CYCLE_SECONDS",
+      "note": "스트레칭 마지막 단계의 호흡 횟수와 사이클 시간을 계산하는 실제 구현이 확인된다."
+     },
+     {
+      "name": "하루 완성 기록·배지",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "recordRoutine({",
+      "note": "루틴 완료 시 기록 함수를 호출하는 연결이 확인되며 WORK_UNITS에도 기록·배지 판정 작업이 완료로 적혀 있다."
+     },
+     {
+      "name": "빡침 버튼·명상 화면",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Calm.jsx",
+      "quote": "const CALM_BREATH_COUNT = 3",
+      "note": "명상 화면에 호흡 안내가 구현되어 있고 프로젝트 자산 목록에 자연 배경·명상 오디오가 존재한다."
+     },
+     {
+      "name": "개인 통계·테스트·배포 준비",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "테스트, 발표, 제출의 최종 책임자는 아직 지정되지 않았다.",
+      "note": "Stats.jsx에는 오늘·전체 완료 횟수와 배지·주간 통계 구현이 확인되고 WORK_UNITS에는 Vercel HTTPS 배포 완료가 기록되어 있지만, 최종 테스트 책임자 미지정과 TECH_SPEC의 타이머·알림·영상 PoC 미실시 때문에 전체 준비는 진행 중이다."
+     }
+    ],
+    "next_steps": [
+     "npm run build와 npm run lint의 실제 실행 결과를 기록한다.",
+     "TECH_SPEC에 미실시로 남은 타이머·브라우저 알림 및 영상 재생 검증을 수행하고 결과를 반영한다.",
+     "테스트·발표·제출 최종 책임자를 지정하고 통합 점검 결과를 WORK_UNITS에 기록한다."
+    ],
+    "unverified": "도구로 파일만 확인했으므로 실제 명령 실행 결과, 화면 이동, 브라우저 저장 지속성, OS 알림 권한 거부 동작, 모바일·PC 반응형, 영상·음성 재생, 배지 중복 방지 및 배포된 URL의 실제 동작은 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "해커톤/office-reset",
+     "chars": 3349
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/TECH_SPEC.md",
+     "chars": 2425
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/PRD.md",
+     "chars": 3751
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/WORK_UNITS.md",
+     "chars": 4838
+    },
+    {
+     "tool": "search_text",
+     "arg": "해커톤/office-reset «npm run»",
+     "chars": 1356
+    },
+    {
+     "tool": "search_text",
+     "arg": "해커톤/office-reset «테스트»",
+     "chars": 3790
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/src/pages/Stats.jsx",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "해커톤/office-reset/README.md",
+     "chars": 1918
+    }
+   ],
+   "tokens": 31225,
+   "start": 33.2,
+   "end": 54.5
+  }
+ ],
+ "reviews": [
+  {
+   "round": 1,
+   "problems": {
+    "4": [
+     "«개인 통계·테스트·배포 준비» 인용한 문장이 파일에 없음: | 배포 | ○○ | `chore/deploy` | 배포 설정 (공통 파일이라 팀 합의 후) | HTTPS"
+    ]
+   }
+  },
+  {
+   "round": 2,
+   "problems": {}
+  }
+ ],
+ "board": {
+  "headline": "여러 과제는 구현과 문서화가 갖춰졌지만, 실행 검증·외부 제출·최종 정합성 확인이 남아 있습니다. 해커톤 관련 작업은 기능 구현 이후 통합 검증과 책임자 지정이 필요한 상태입니다.",
+  "projects": [
+   {
+    "name": "회의 받아쓰기 실습",
+    "path": "03_06.실습_회의 받아쓰기",
+    "criterion": "공통 단계",
+    "plan_doc": "",
+    "next_steps": [
+     "사람 음성만으로 3~10분 회의를 다시 녹음해 실시간 전사 성능을 재측정한다.",
+     "사내 용어·제품 코드·영어 약어를 포함한 테스트를 추가한다.",
+     "실습 결과의 미완료 성찰 질문을 작성하고, 완성된 결과를 공유·제출할 위치를 정한다."
+    ],
+    "unverified": "실시간 창 프로그램을 실제 마이크로 실행한 전체 로그와 외부 제출·공유 여부는 파일 목록과 기록만으로 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "기획",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+      "quote": "학습자가 직접 하는 실습 = 07절 하나 (p17~22) — ✅ 거의 완료",
+      "note": "실습 범위와 세부 과제가 체크리스트로 정리되어 있고, 실제 녹음·정답 구간·비교 실험으로 이어진 결과물이 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "구현",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/live_transcribe.py",
+      "quote": "- transcripts/live/ 에 받아쓰기(.txt/.json)와 원본 소리(.wav)를 함께 저장한다",
+      "note": "파일 받아쓰기와 마이크·파일 기반 실시간 전사를 수행하는 도구가 구현되어 있으며 결과 저장 방식도 정의되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "실행 확인",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/runs_log.csv",
+      "quote": "20261112-162645,GPU_turbo,ref,models/turbo,cuda/float16,없음,False,자동,False,False,2.3,3.9,4,4.9,3.3,transcripts/exp/ref_GPU_turbo_turbo_cuda_20261112-162645.txt",
+      "note": "small·medium·turbo와 CPU·GPU, 전처리·프롬프트 조합을 실제 실행하고 추론 시간·CER·결과 파일을 기록했다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "문서",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/minutes/회의록_D_강의프롬프트_medium.md",
+      "quote": "# 회의록 D: 강의 프롬프트 + medium 받아쓰기",
+      "note": "생성된 회의록에 결정·할 일·미결 사항과 원본 시간 위치, 의심 구간이 정리되어 있고 별도 결과 정리 문서도 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "배포·공유·저장소 공개 등 외부 전달을 확인할 수 있는 흔적은 찾지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 4,
+    "total": 5,
+    "summary": "회의 받아쓰기 도구와 비교 실험, 결과 문서는 갖춰졌으며 외부 공유·제출 흔적은 확인되지 않았습니다.",
+    "remaining": [
+     "사람 음성 회의를 다시 녹음해 실시간 전사 성능을 재측정합니다.",
+     "사내 용어·제품 코드·영어 약어를 포함한 테스트를 추가합니다.",
+     "미완료 성찰 질문을 작성하고 결과의 공유·제출 위치를 정합니다."
+    ]
+   },
+   {
+    "name": "컨텍스트 엔지니어링 과제",
+    "path": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+    "criterion": "공통 단계",
+    "plan_doc": "",
+    "next_steps": [
+     "규칙을 실제 요청에 적용한 결과 예시를 my-work-practice에 저장하기",
+     "가이드 적용 전후 실행 결과와 검증 기록 남기기",
+     "제출 또는 공유 위치와 일자를 기록하기"
+    ],
+    "unverified": "README.md는 도구에서 읽을 수 없어 내용과 제출 관련 안내 여부를 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "기획",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "확인 가능한 파일 목록에 별도의 기획서나 요구사항 정리 산출물이 없고, README는 설명 문서로만 취급해야 하므로 기획 완료를 입증할 결과물이 없다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "구현",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/rules/game-brief.md",
+      "quote": "- 항목은 \"핵심 재미 / 플레이 루프 / 위험 요소\" 3개만 쓴다.",
+      "note": "my-work-practice에 게임 기획 요약과 용어 설명을 위한 구체적인 규칙 파일이 작성되어 있고, 가이드 없는 비교 폴더에도 대응 산출물이 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "실행 확인",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "실행 결과, 테스트 기록, 생성된 답변 샘플 등 규칙이 실제로 적용됐음을 보여 주는 산출물을 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "문서",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+      "quote": "# 내 업무 안내판",
+      "note": "작업 공간의 사용 상황과 먼저 읽을 규칙 파일을 안내하는 문서가 존재한다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "배포, 공유, 저장소 공개 등 외부 전달 흔적을 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 2,
+    "total": 5,
+    "summary": "규칙 파일과 안내 문서는 있으나 별도 기획 산출물, 실제 적용 결과, 외부 제출 흔적은 확인되지 않았습니다.",
+    "remaining": [
+     "규칙을 실제 요청에 적용한 결과 예시를 my-work-practice에 저장합니다.",
+     "가이드 적용 전후의 실행 결과와 검증 기록을 남깁니다.",
+     "제출 또는 공유 위치와 일자를 기록합니다."
+    ]
+   },
+   {
+    "name": "Marvel Link Agent",
+    "path": "06.에이전트 팀 꾸리기/marvel-link-agent",
+    "criterion": "계획",
+    "plan_doc": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+    "next_steps": [
+     "공개 GitHub 저장소 URL 또는 커밋 흔적을 확인해 제출 요건을 확정한다.",
+     "감독 관계를 유지하면서 일반 경로에는 쓰지 않는 방식으로 보완한다.",
+     "문서에 없는 등장 약 10%를 추가 자료로 보강하고 확인 문항을 재실행한다."
+    ],
+    "unverified": "공개 GitHub 게시 여부와 API 키가 실제로 포함되지 않았는지는 로컬 목록과 읽은 문서만으로 완전히 검증하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "질문-답변 및 화면",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+      "quote": "st.dataframe([{\"주어\": bare(t[\"subject\"]), \"관계\": f\"{t['relation']} ({KO[t['relation']]})\", \"대상\": bare(t[\"object\"]),",
+      "note": "앱 코드가 답변 아래에 경로 그래프와 조회한 삼중항 표를 출력하도록 구현되어 있고 데모 캡처도 존재한다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "전후 그래프 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "인터랙티브 화면: `output/compare.html`을 내려받아 브라우저로 연다. 같은 폴더의 `graph_before.html`과 `graph_after.html`이 함께 있어야 한다.",
+      "note": "전후 인터랙티브 HTML과 비교 이미지·개수 변화가 output 및 보고서에 남아 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "8개 확인 문항과 판정",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "| | | | **정답 수** | **5/8** | **6/8** |",
+      "note": "8개 문항을 전후 에이전트에 실행한 결과와 오답 원인이 보고서 및 data/check_results.csv·judgments.csv에 기록되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "저장소·실행물·키 보호",
+      "status": "진행 중",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "`.env.example`을 `.env`로 복사하고 OpenAI 키를 적은 뒤 데모를 실행합니다.",
+      "note": "실행 코드·캡처·보고서는 폴더에 있으나, 공개 GitHub 저장소에 실제로 게시된 흔적과 API 키 부재는 로컬 파일 목록만으로 완전히 검증하지 못했다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "피어리뷰·요약·발표 문서",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "## 6. 데모와 회고",
+      "note": "피어리뷰에서 발견된 문제와 수정 내역을 보고서에 기록했고, docs 폴더에 피어리뷰·요약정리본·발표대본 파일이 존재한다.",
+      "shown": "끝남",
+      "problems": []
+     }
+    ],
+    "done": 4,
+    "total": 5,
+    "summary": "질의 화면, 전후 그래프 비교, 확인 문항 검증과 발표 문서는 갖춰졌으며 공개 저장소 게시와 키 보호는 완전히 검증되지 않았습니다.",
+    "remaining": [
+     "공개 GitHub 저장소 URL 또는 커밋 흔적을 확인해 제출 요건을 확정합니다.",
+     "감독 관계를 유지하면서 일반 경로에는 쓰지 않는 방식으로 보완합니다.",
+     "문서에 없는 등장 요소를 추가 자료로 보강하고 확인 문항을 다시 실행합니다."
+    ]
+   },
+   {
+    "name": "Movie Combo Agent",
+    "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+    "criterion": "계획",
+    "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+    "next_steps": [
+     "LangGraph 기반 질문 해석·조회·답변 코드와 Streamlit 데모를 추가하고 실제 질의 실행을 확인하기",
+     "8개 확인 문항의 전후 결과·오류 원인을 기록한 검증 문서 만들기",
+     "REPORT.md, 피어리뷰·요약·발표 문서를 작성해 저장소 제출 준비하기"
+    ],
+    "unverified": "graph_before.json·graph_after.json의 실제 내부 개수와 코드 실행 재현은 파일을 직접 읽어 검증하지 못했다. 에이전트·화면·보고서가 다른 경로에 있는지도 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "질의부터 답변까지 에이전트 실행",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 질문을 넣으면 조회부터 답변까지 오류 없이 돌고, 화면에 삼중항이나 경로가 보인다.",
+      "note": "폴더에 LangGraph/OpenAI 에이전트나 질문 입력 애플리케이션 코드가 없고, 확인되는 코드는 그래프 생성과 시각화 코드뿐이다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "전후 그래프 인터랙티브 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/visualize.py",
+      "quote": "바꾸기 전과 후의 그래프를 같은 조건으로 그려 비교한다.",
+      "note": "graph_before.json·graph_after.json과 output/compare.html, graph_before.html, graph_after.html이 있으며, 시각화 코드가 동일 조건의 전후 비교와 인터랙티브 HTML 생성을 구현한다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "확인 문항 8건 검증",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 문항 8건을 전후 에이전트에 넣어 직접 판정하고, 틀린 원인을 적었다.",
+      "note": "8건의 전후 에이전트 실행 결과나 판정·오류 원인 기록 파일을 찾지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "GitHub REPORT 및 키 제외 제출",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] GitHub 저장소에 실행 코드와 화면 캡처가 담긴 `REPORT.md`가 있고, API 키는 없다.",
+      "note": "실행 코드·시각화 산출물은 있으나 REPORT.md와 GitHub 제출 흔적은 확인되지 않았다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "피어리뷰·요약·발표 대본",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 피어리뷰 초안, 요약정리본, 발표 대본을 만들었다.",
+      "note": "해당 문서 산출물이 폴더 목록에 없다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 1,
+    "total": 5,
+    "summary": "그래프 전후 비교와 시각화 산출물은 있으나 에이전트 실행, 확인 문항 검증, 제출 문서와 발표 자료는 확인되지 않았습니다.",
+    "remaining": [
+     "LangGraph 기반 질문 해석·조회·답변 코드와 Streamlit 데모를 추가하고 실제 질의 실행을 확인합니다.",
+     "확인 문항의 전후 결과와 오류 원인을 기록한 검증 문서를 만듭니다.",
+     "REPORT.md와 피어리뷰·요약·발표 문서를 작성해 저장소 제출을 준비합니다."
+    ]
+   },
+   {
+    "name": "Office Reset",
+    "path": "해커톤/office-reset",
+    "criterion": "계획",
+    "plan_doc": "해커톤/office-reset/PRD.md",
+    "next_steps": [
+     "npm run build와 npm run lint의 실제 실행 결과를 기록한다.",
+     "TECH_SPEC에 미실시로 남은 타이머·브라우저 알림 및 영상 재생 검증을 수행하고 결과를 반영한다.",
+     "테스트·발표·제출 최종 책임자를 지정하고 통합 점검 결과를 WORK_UNITS에 기록한다."
+    ],
+    "unverified": "도구로 파일만 확인했으므로 실제 명령 실행 결과, 화면 이동, 브라우저 저장 지속성, OS 알림 권한 거부 동작, 모바일·PC 반응형, 영상·음성 재생, 배지 중복 방지 및 배포된 URL의 실제 동작은 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "온보딩·설정 저장",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/src/App.jsx",
+      "quote": "const [settings] = useSettings()",
+      "note": "앱에서 설정 훅을 연결한 결과는 확인되지만 PRD의 온보딩 전체 흐름과 알림 동의·주기·사운드의 저장 지속성까지 모두 검증된 근거는 없다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "업무 타이머·스트레칭 알림",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/src/App.jsx",
+      "quote": "useAlertScheduler()",
+      "note": "알림 스케줄러가 앱에 연결되어 있으나 TECH_SPEC은 타이머와 브라우저·OS 알림을 미검증으로 기록하고 있다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "부위별 스트레칭 루틴",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "const [plan] = useState(() => planRoutine(data.stretches, ROUTINE_MOVE_COUNT))",
+      "note": "스트레칭 데이터에서 루틴을 구성하고 정해진 동작 수를 적용하는 실제 화면 구현이 확인된다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "동작 영상·5초 카운트·수동 전환",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "// 흐름: (알림으로 들어오면 큰 시작 버튼) → 동작 ROUTINE_MOVE_COUNT개(영상이 한 바퀴 돌고 음성이 끝나면 5초 카운트, \"다음\" 버튼)",
+      "note": "영상 루프·음성 종료 뒤 카운트와 다음 버튼으로 진행하는 흐름이 구현물에 명시되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "마지막 호흡 루틴",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "const BREATH_TOTAL_SECONDS = BREATH_COUNT * BREATH_CYCLE_SECONDS",
+      "note": "스트레칭 마지막 단계의 호흡 횟수와 사이클 시간을 계산하는 실제 구현이 확인된다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "하루 완성 기록·배지",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "recordRoutine({",
+      "note": "루틴 완료 시 기록 함수를 호출하는 연결이 확인되며 WORK_UNITS에도 기록·배지 판정 작업이 완료로 적혀 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "빡침 버튼·명상 화면",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Calm.jsx",
+      "quote": "const CALM_BREATH_COUNT = 3",
+      "note": "명상 화면에 호흡 안내가 구현되어 있고 프로젝트 자산 목록에 자연 배경·명상 오디오가 존재한다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "개인 통계·테스트·배포 준비",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "테스트, 발표, 제출의 최종 책임자는 아직 지정되지 않았다.",
+      "note": "Stats.jsx에는 오늘·전체 완료 횟수와 배지·주간 통계 구현이 확인되고 WORK_UNITS에는 Vercel HTTPS 배포 완료가 기록되어 있지만, 최종 테스트 책임자 미지정과 TECH_SPEC의 타이머·알림·영상 PoC 미실시 때문에 전체 준비는 진행 중이다.",
+      "shown": "진행 중",
+      "problems": []
+     }
+    ],
+    "done": 5,
+    "total": 8,
+    "summary": "스트레칭·호흡·기록·명상 기능은 구현됐고, 온보딩·알림·타이머 검증과 최종 테스트·제출 준비는 진행 중입니다.",
+    "remaining": [
+     "npm run build와 npm run lint의 실제 실행 결과를 기록합니다.",
+     "타이머·브라우저 알림·영상 재생 검증을 수행하고 TECH_SPEC에 결과를 반영합니다.",
+     "테스트·발표·제출 최종 책임자를 지정하고 통합 점검 결과를 WORK_UNITS에 기록합니다."
+    ]
+   },
+   {
+    "name": "스트레칭 콘텐츠 후보",
+    "path": "해커톤/stretch-content-candidates",
+    "criterion": "공통 단계",
+    "plan_doc": "",
+    "next_steps": [
+     "후보표의 16개 최종 ID와 JSON의 active/reserve 및 각 명세 ID를 하나의 매핑표로 통일한다.",
+     "루틴을 12개 기준으로 유지할지 16개 기준으로 변경할지 결정하고 루틴 결정사항과 JSON을 갱신한다.",
+     "최소 1개씩 3D 샘플 영상을 생성해 카운트·자세·좌우 반전·주의 문구를 실행 확인한다."
+    ],
+    "unverified": "stretches.json의 6,000자 이후에 있는 reserve 항목과 전체 ID 목록은 도구 출력 제한으로 직접 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "기획",
+      "status": "끝남",
+      "evidence_file": "해커톤/stretch-content-candidates/루틴_흐름_결정사항.md",
+      "quote": "# 루틴 화면 흐름 결정사항 (○○ 파트)",
+      "note": "후보 선정과 루틴 구성, 호흡, 동작 전환 등 핵심 방향을 별도 결정사항 문서로 정리했다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "구현",
+      "status": "진행 중",
+      "evidence_file": "해커톤/stretch-content-candidates/stretches.json",
+      "quote": "  \"_comment\": \"스트레칭 동작 데이터 (○○ 담당). 1차 12개(status active), 예비 4개(status reserve). 프롬프트는 포함하지 않음. 영상 파일명은 id + .mp4\",",
+      "note": "JSON 산출물과 부위별 명세는 있으나 후보표의 최종 16개(N1~N4, S2~S5, W1·W2·W4·W5, L1~L4)와 JSON의 12개 active·4개 reserve 체계 및 ID가 완전히 일치하는지 정리되지 않았다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "실행 확인",
+      "status": "안 함",
+      "evidence_file": "해커톤/stretch-content-candidates/동작_명세_목_AI용.md",
+      "quote": "**주의: 각도와 시간 값은 AI가 정한 시작값(추정)이다.**",
+      "note": "실제 3D 영상이나 샘플 생성·검증 결과가 없고, 각도와 시간도 샘플 후 조정하도록 남아 있어 실행 확인 흔적을 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "문서",
+      "status": "진행 중",
+      "evidence_file": "해커톤/stretch-content-candidates/스트레칭_동작_후보표.md",
+      "quote": "# 스트레칭 동작 후보표 (초안)",
+      "note": "후보표, 부위별 AI 명세, 루틴 결정사항, JSON까지 문서화되어 있으나 후보표의 16개 확정안과 JSON의 active/reserve 구분 및 루틴의 12개 결정안이 서로 충돌한다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "배포, 공유, 저장소 공개 등 외부 전달을 입증하는 파일이나 기록은 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 1,
+    "total": 5,
+    "summary": "후보와 루틴 관련 문서는 있으나 산출물 간 ID와 구성 기준이 일치하지 않고, 영상 기반 실행 검증과 외부 제출은 확인되지 않았습니다.",
+    "remaining": [
+     "후보표, JSON, 명세의 ID와 active·reserve 구분을 하나의 매핑표로 통일합니다.",
+     "루틴 구성 기준을 결정하고 루틴 결정사항과 JSON을 갱신합니다.",
+     "부위별 샘플 영상을 생성해 카운트·자세·좌우 반전·주의 문구를 확인합니다."
+    ]
+   }
+  ],
+  "stray_numbers": []
+ },
+ "log": [
+  "① 기획: 프로젝트 6개로 나눔",
+  "   1. 회의 받아쓰기 실습 (기준: 공통 단계)",
+  "   2. 컨텍스트 엔지니어링 과제 (기준: 공통 단계)",
+  "   3. Marvel Link Agent (기준: 계획)",
+  "   4. Movie Combo Agent (기준: 계획)",
+  "   5. Office Reset (기준: 계획)",
+  "   6. 스트레칭 콘텐츠 후보 (기준: 공통 단계)",
+  "   ② 워커 «회의 받아쓰기 실습» 도구 8번, 항목 5개, 17초",
+  "   ② 워커 «컨텍스트 엔지니어링 과제» 도구 8번, 항목 5개, 18초",
+  "   ② 워커 «Marvel Link Agent» 도구 8번, 항목 5개, 22초",
+  "   ② 워커 «Movie Combo Agent» 도구 8번, 항목 5개, 18초",
+  "   ② 워커 «Office Reset» 도구 8번, 항목 8개, 20초",
+  "   ② 워커 «스트레칭 콘텐츠 후보» 도구 8번, 항목 5개, 19초",
+  "③ 점검: 문제 1건 → Office Reset만 다시 맡김",
+  "   ② 워커 «Office Reset» 도구 8번, 항목 8개, 21초",
+  "③ 점검: 문제 없음",
+  "④ 종합: 프로젝트 6개를 현황판으로 묶음"
+ ],
+ "tool_calls": 56,
+ "tokens": 176264,
+ "tokens_by_model": {
+  "gpt-5.6-terra": 6394,
+  "gpt-5.6-luna": 169870
+ },
+ "seconds": 66.0
+}

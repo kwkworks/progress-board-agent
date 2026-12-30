@@ -1,0 +1,489 @@
+{
+ "kind": "team",
+ "base": "work",
+ "paths": [
+  "06.에이전트 팀 꾸리기"
+ ],
+ "tasks": [
+  {
+   "name": "marvel-link-agent",
+   "path": "06.에이전트 팀 꾸리기/marvel-link-agent",
+   "criterion": "계획",
+   "plan_doc": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+   "brief": "PRD.md를 완료 기준으로 삼아 Marvel 링크 에이전트의 현재 구현 상태와 요구사항 충족 여부를 점검하세요. REPORT.md는 기존 결과 설명으로 참고하되, 소스·설정·테스트/검증 가능 경로를 함께 확인해 진행도를 판단하세요."
+  },
+  {
+   "name": "movie-combo-agent",
+   "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+   "criterion": "계획",
+   "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+   "brief": "PRD.md의 요구사항과 movie-combo-agent 구현물(build_graph.py, visualize.py, 환경설정 및 기타 소스)을 대조해 완료된 기능, 미완료 기능, 실행·검증 상태를 점검하세요."
+  }
+ ],
+ "skipped": "최상위의 PDF·IPYNB·HTML·MD 파일은 강의 자료, 노트, 또는 단일 문서로 보이며 독립적으로 결과물을 만드는 프로젝트 폴더로 분류하지 않았습니다. marvel-link-agent와 movie-combo-agent 내부는 각각 하나의 프로젝트로 묶어 하위 폴더나 파일 단위로 분할하지 않았습니다.",
+ "results": [
+  {
+   "idx": 0,
+   "round": 1,
+   "order": "[프로젝트] marvel-link-agent\n[폴더] 06.에이전트 팀 꾸리기/marvel-link-agent\n[기준] 계획\n[계획 문서] 06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md\n[지시] PRD.md를 완료 기준으로 삼아 Marvel 링크 에이전트의 현재 구현 상태와 요구사항 충족 여부를 점검하세요. REPORT.md는 기존 결과 설명으로 참고하되, 소스·설정·테스트/검증 가능 경로를 함께 확인해 진행도를 판단하세요.\n[다른 워커가 맡은 프로젝트] 06.에이전트 팀 꾸리기/movie-combo-agent",
+   "report": {
+    "items": [
+     {
+      "name": "질문-답변 에이전트",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/agent.py",
+      "quote": "LLM은 질문 해석과 답변 쓰기만 맡고, 경로는 코드가 찾는다.",
+      "note": "LangGraph 기반 질문 해석·영화 검색·경로 조회·답변 작성 흐름이 소스에 구현되어 있고 app.py에서 결과를 표시한다."
+     },
+     {
+      "name": "전후 그래프 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "인터랙티브 화면: `output/compare.html`을 내려받아 브라우저로 연다. 같은 폴더의 `graph_before.html`과 `graph_after.html`이 함께 있어야 한다.",
+      "note": "전후 그래프 HTML과 비교 이미지가 output에 존재하며 REPORT.md에 동일 조건과 개수 변화가 기록되어 있다."
+     },
+     {
+      "name": "8개 확인 문항 실행·판정",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/data/judgments.csv",
+      "quote": "8,after,정답,범위 밖 영화를 거절했다",
+      "note": "judgments.csv에 1~8번 문항의 before/after 판정과 원인이 기록되어 있고, PRD에는 최종 정답 수가 before 5/8, after 6/8로 정리되어 있다."
+     },
+     {
+      "name": "실행 코드·캡처 보고서와 API 키 제외",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "그래프와 추출 결과는 저장소에 들어 있어 다시 만들지 않아도 됩니다.",
+      "note": "REPORT.md와 agent/app 실행 코드, output 캡처·HTML이 함께 존재하며 .env.example만 있고 실제 키 파일은 목록에서 확인되지 않았다."
+     },
+     {
+      "name": "피어리뷰·요약·발표 자료",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/docs/피어리뷰.md",
+      "quote": "",
+      "note": "docs 폴더에 피어리뷰.md, 요약정리본.md, 발표대본.md가 모두 존재한다."
+     }
+    ],
+    "next_steps": [
+     "8개 확인 문항을 다시 실행해 현재 코드와 CSV 판정이 일치하는지 확인",
+     "실제 배포 URL에서 Streamlit 질문·비교 화면을 재검증",
+     "PRD의 알려진 한계(감독 정보 누락, 문서에 없는 등장)를 보고서에 명시"
+    ],
+    "unverified": "이번 점검에서는 호출 한도상 run_checks.py·visualize.py의 실제 재실행과 docs/피어리뷰.md 본문, Git 원격 저장소 공개 상태는 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent",
+     "chars": 1798
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/agent.py",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md (6000자부터)",
+     "chars": 1843
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/data/judgments.csv",
+     "chars": 833
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/data/checks.csv",
+     "chars": 1133
+    }
+   ],
+   "tokens": 33353,
+   "start": 7.1,
+   "end": 25.3
+  },
+  {
+   "idx": 1,
+   "round": 1,
+   "order": "[프로젝트] movie-combo-agent\n[폴더] 06.에이전트 팀 꾸리기/movie-combo-agent\n[기준] 계획\n[계획 문서] 06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md\n[지시] PRD.md의 요구사항과 movie-combo-agent 구현물(build_graph.py, visualize.py, 환경설정 및 기타 소스)을 대조해 완료된 기능, 미완료 기능, 실행·검증 상태를 점검하세요.\n[다른 워커가 맡은 프로젝트] 06.에이전트 팀 꾸리기/marvel-link-agent",
+   "report": {
+    "items": [
+     {
+      "name": "질의부터 답변까지 에이전트 실행",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 질문을 넣으면 조회부터 답변까지 오류 없이 돌고, 화면에 삼중항이나 경로가 보인다.",
+      "note": "폴더에는 build_graph.py와 visualize.py 및 그래프 산출물만 있고 질문 해석·시작 노드 탐색·그래프 조회·LLM 답변·화면을 연결하는 에이전트 소스가 확인되지 않았다."
+     },
+     {
+      "name": "전후 그래프 인터랙티브 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/output/compare.html",
+      "quote": "<p>반경 1, 노드 상한 80개, 같은 정제 규칙. 두 그래프에 모두 있는 노드는 같은 자리에 있습니다.",
+      "note": "compare.html이 graph_before.html과 graph_after.html을 iframe으로 포함하고 동일 조건과 개수 변화 표를 제공하며, 산출물 HTML이 실제로 존재한다."
+     },
+     {
+      "name": "확인 문항 8건 직접 판정",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 문항 8건을 전후 에이전트에 넣어 직접 판정하고, 틀린 원인을 적었다.",
+      "note": "8건의 전후 에이전트 실행 결과나 판정·오류 원인 기록 파일이 폴더에서 확인되지 않았다."
+     },
+     {
+      "name": "GitHub REPORT.md 및 키 제외 제출",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] GitHub 저장소에 실행 코드와 화면 캡처가 담긴 `REPORT.md`가 있고, API 키는 없다.",
+      "note": "REPORT.md나 저장소 제출 흔적은 없고, .env.example에는 키 변수명만 있으나 실제 GitHub 공개·키 부재 여부는 확인되지 않는다."
+     },
+     {
+      "name": "피어리뷰·요약정리·발표 대본",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 피어리뷰 초안, 요약정리본, 발표 대본을 만들었다.",
+      "note": "해당 문서 파일이 폴더 목록에 없다."
+     }
+    ],
+    "next_steps": [
+     "LangGraph/OpenAI 기반 질의-조회-답변 에이전트와 삼중항·경로 출력 화면을 구현한다.",
+     "확인 문항 8건을 전후 그래프에 실행하고 답·오답 원인을 기록한다.",
+     "REPORT.md와 피어리뷰·요약·발표 대본을 작성해 저장소 제출을 확인한다."
+    ],
+    "unverified": "build_graph.py의 산출물(data/graph_before.json, data/graph_after.json, output/schema_diff.csv)은 존재하며 schema_diff.csv에 노드 1,615→1,014, 엣지 2,680→1,724, WORKED_WITH 0→598이 기록되어 있다. visualize.py 실행 결과로 보이는 전후 HTML도 존재하지만, 이 점검에서는 명령을 직접 재실행하지 않았다. GitHub 원격 저장소 공개 여부와 실제 API 키 유출 여부는 파일 목록만으로 확인할 수 없다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent",
+     "chars": 1220
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+     "chars": 3838
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/build_graph.py",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/visualize.py",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/output/schema_diff.csv",
+     "chars": 235
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/output/compare.html",
+     "chars": 2376
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/requirements.txt",
+     "chars": 27
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/.env.example",
+     "chars": 16
+    }
+   ],
+   "tokens": 20423,
+   "start": 7.1,
+   "end": 24.1
+  },
+  {
+   "idx": 0,
+   "round": 2,
+   "order": "[프로젝트] marvel-link-agent\n[폴더] 06.에이전트 팀 꾸리기/marvel-link-agent\n[기준] 계획\n[계획 문서] 06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md\n[지시] PRD.md를 완료 기준으로 삼아 Marvel 링크 에이전트의 현재 구현 상태와 요구사항 충족 여부를 점검하세요. REPORT.md는 기존 결과 설명으로 참고하되, 소스·설정·테스트/검증 가능 경로를 함께 확인해 진행도를 판단하세요.\n[다른 워커가 맡은 프로젝트] 06.에이전트 팀 꾸리기/movie-combo-agent\n\n[다시 맡기는 이유]\n- «피어리뷰·요약·발표 자료» 근거 문장이 비어 있음\n문제가 된 항목만 다시 확인하고, 나머지는 그대로 두어 항목표 전체를 낸다.\n[이전 결과]\n{'items': [{'name': '질문-답변 에이전트', 'status': '끝남', 'evidence_file': '06.에이전트 팀 꾸리기/marvel-link-agent/agent.py', 'quote': 'LLM은 질문 해석과 답변 쓰기만 맡고, 경로는 코드가 찾는다.', 'note': 'LangGraph 기반 질문 해석·영화 검색·경로 조회·답변 작성 흐름이 소스에 구현되어 있고 app.py에서 결과를 표시한다.'}, {'name': '전후 그래프 비교', 'status': '끝남', 'evidence_file': '06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md', 'quote': '인터랙티브 화면: `output/compare.html`을 내려받아 브라우저로 연다. 같은 폴더의 `graph_before.html`과 `graph_after.html`이 함께 있어야 한다.', 'note': '전후 그래프 HTML과 비교 이미지가 output에 존재하며 REPORT.md에 동일 조건과 개수 변화가 기록되어 있다.'}, {'name': '8개 확인 문항 실행·판정', 'status': '끝남', 'evidence_file': '06.에이전트 팀 꾸리기/marvel-link-agent/data/judgments.csv', 'quote': '8,after,정답,범위 밖 영화를 거절했다', 'note': 'judgments.csv에 1~8번 문항의 before/after 판정과 원인이 기록되어 있고, PRD에는 최종 정답 수가 before 5/8, after 6/8로 정리되어 있다.'}, {'name': '실행 코드·캡처 보고서와 API 키 제외', 'status': '끝남', 'evidence_file': '06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md', 'quote': '그래프와 추출 결과는 저장소에 들어 있어 다시 만들지 않아도 됩니다.', 'note': 'REPORT.md와 agent/app 실행 코드, output 캡처·HTML이 함께 존재하며 .env.example만 있고 실제 키 파일은 목록에서 확인되지 않았다.'}, {'name': '피어리뷰·요약·발표 자료', 'status': '끝남', 'evidence_file': '06.에이전트 팀 꾸리기/marvel-link-agent/docs/피어리뷰.md', 'quote': '', 'note': 'docs 폴더에 피어리뷰.md, 요약정리본.md, 발표대본.md가 모두 존재한다.'}], 'next_steps': ['8개 확인 문항을 다시 실행해 현재 코드와 CSV 판정이 일치하는지 확인', '실제 배포 URL에서 Streamlit 질문·비교 화면을 재검증', 'PRD의 알려진 한계(감독 정보 누락, 문서에 없는 등장)를 보고서에 명시'], 'unverified': '이번 점검에서는 호출 한도상 run_checks.py·visualize.py의 실제 재실행과 docs/피어리뷰.md 본문, Git 원격 저장소 공개 상태는 확인하지 못했다.'}",
+   "report": {
+    "items": [
+     {
+      "name": "질문-답변 에이전트",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/agent.py",
+      "quote": "LLM은 질문 해석과 답변 쓰기만 맡고, 경로는 코드가 찾는다.",
+      "note": "agent.py에 LangGraph 기반 질문 해석, 영화·경로 조회, 답변 작성 흐름이 구현되어 있고 app.py가 답변·경로·삼중항을 화면에 표시한다."
+     },
+     {
+      "name": "전후 그래프 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+      "quote": "- [x] 전후 그래프를 같은 조건의 인터랙티브 HTML로 비교하고, 개수 변화를 기록했다.",
+      "note": "output에 graph_before.html, graph_after.html, compare.html과 비교 이미지가 있고 PRD 완료 기준에도 같은 조건 비교와 개수 기록이 명시되어 있다."
+     },
+     {
+      "name": "8개 확인 문항 실행·판정",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/data/judgments.csv",
+      "quote": "8,after,정답,범위 밖 영화를 거절했다",
+      "note": "judgments.csv에 1~8번 문항의 before/after 판정과 원인이 모두 기록되어 있으며, PRD에는 최종 정답 수가 before 5/8, after 6/8로 정리되어 있다."
+     },
+     {
+      "name": "실행 코드·캡처 보고서와 API 키 제외",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "그래프와 추출 결과는 저장소에 들어 있어 다시 만들지 않아도 됩니다.",
+      "note": "agent.py와 app.py 등 실행 코드, output 캡처·HTML, REPORT.md가 존재하고 실제 키 파일 없이 .env.example만 확인된다."
+     },
+     {
+      "name": "피어리뷰·요약·발표 자료",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/docs/피어리뷰.md",
+      "quote": "- **아쉬운 점:** 《인피니티 워》와 《엔드게임》이 어떻게 이어지는지 물으면 답변 문장이 인물만 말하고, 두 영화를 잇는 스톤 6개는 경로 목록에서만 보인다.",
+      "note": "docs 폴더에 피어리뷰.md, 요약정리본.md, 발표대본.md가 모두 존재하며, 피어리뷰 본문에도 자가 점검과 개선 의견이 작성되어 있다."
+     }
+    ],
+    "next_steps": [
+     "8개 확인 문항을 다시 실행해 현재 코드와 judgments.csv 판정이 일치하는지 확인",
+     "실제 배포 URL에서 Streamlit 질문·비교 화면을 재검증",
+     "PRD에 적힌 감독 정보 누락과 문서에 없는 등장 같은 알려진 한계를 발표 자료와 보고서에 명시"
+    ],
+    "unverified": "이번 점검에서는 run_checks.py·visualize.py의 실제 재실행, 실제 배포 URL 확인, GitHub 원격 저장소 공개 상태를 확인하지 못했다."
+   },
+   "error": "",
+   "trace": [
+    {
+     "tool": "list_files",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent",
+     "chars": 1798
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/agent.py",
+     "chars": 6024
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+     "chars": 6023
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/docs/피어리뷰.md",
+     "chars": 1446
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md (6000자부터)",
+     "chars": 1843
+    },
+    {
+     "tool": "read_file",
+     "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/data/judgments.csv",
+     "chars": 833
+    }
+   ],
+   "tokens": 30254,
+   "start": 25.3,
+   "end": 42.6
+  }
+ ],
+ "reviews": [
+  {
+   "round": 1,
+   "problems": {
+    "0": [
+     "«피어리뷰·요약·발표 자료» 근거 문장이 비어 있음"
+    ]
+   }
+  },
+  {
+   "round": 2,
+   "problems": {
+    "0": [
+     "«전후 그래프 비교» 계획 문서에 적힌 말뿐임. 실제 결과물에서 근거를 찾아야 함"
+    ]
+   }
+  }
+ ],
+ "board": {
+  "headline": "marvel-link-agent는 에이전트와 제출 자료가 갖춰져 있으며 그래프 비교와 배포 화면 검증이 남아 있다. movie-combo-agent는 그래프 비교 산출물은 있으나 질의 응답 에이전트와 검증·제출 자료를 마련해야 한다.",
+  "projects": [
+   {
+    "name": "marvel-link-agent",
+    "path": "06.에이전트 팀 꾸리기/marvel-link-agent",
+    "criterion": "계획",
+    "plan_doc": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+    "next_steps": [
+     "8개 확인 문항을 다시 실행해 현재 코드와 judgments.csv 판정이 일치하는지 확인",
+     "실제 배포 URL에서 Streamlit 질문·비교 화면을 재검증",
+     "PRD에 적힌 감독 정보 누락과 문서에 없는 등장 같은 알려진 한계를 발표 자료와 보고서에 명시"
+    ],
+    "unverified": "이번 점검에서는 run_checks.py·visualize.py의 실제 재실행, 실제 배포 URL 확인, GitHub 원격 저장소 공개 상태를 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "질문-답변 에이전트",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/agent.py",
+      "quote": "LLM은 질문 해석과 답변 쓰기만 맡고, 경로는 코드가 찾는다.",
+      "note": "agent.py에 LangGraph 기반 질문 해석, 영화·경로 조회, 답변 작성 흐름이 구현되어 있고 app.py가 답변·경로·삼중항을 화면에 표시한다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "전후 그래프 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+      "quote": "- [x] 전후 그래프를 같은 조건의 인터랙티브 HTML로 비교하고, 개수 변화를 기록했다.",
+      "note": "output에 graph_before.html, graph_after.html, compare.html과 비교 이미지가 있고 PRD 완료 기준에도 같은 조건 비교와 개수 기록이 명시되어 있다.",
+      "shown": "확인 안 됨",
+      "problems": [
+       "«전후 그래프 비교» 계획 문서에 적힌 말뿐임. 실제 결과물에서 근거를 찾아야 함"
+      ]
+     },
+     {
+      "name": "8개 확인 문항 실행·판정",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/data/judgments.csv",
+      "quote": "8,after,정답,범위 밖 영화를 거절했다",
+      "note": "judgments.csv에 1~8번 문항의 before/after 판정과 원인이 모두 기록되어 있으며, PRD에는 최종 정답 수가 before 5/8, after 6/8로 정리되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "실행 코드·캡처 보고서와 API 키 제외",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "그래프와 추출 결과는 저장소에 들어 있어 다시 만들지 않아도 됩니다.",
+      "note": "agent.py와 app.py 등 실행 코드, output 캡처·HTML, REPORT.md가 존재하고 실제 키 파일 없이 .env.example만 확인된다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "피어리뷰·요약·발표 자료",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/docs/피어리뷰.md",
+      "quote": "- **아쉬운 점:** 《인피니티 워》와 《엔드게임》이 어떻게 이어지는지 물으면 답변 문장이 인물만 말하고, 두 영화를 잇는 스톤 6개는 경로 목록에서만 보인다.",
+      "note": "docs 폴더에 피어리뷰.md, 요약정리본.md, 발표대본.md가 모두 존재하며, 피어리뷰 본문에도 자가 점검과 개선 의견이 작성되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     }
+    ],
+    "done": 4,
+    "total": 5,
+    "summary": "질문 응답 에이전트, 문항 판정 기록, 실행·발표 자료가 있으며 전후 그래프 비교는 확인이 필요하다.",
+    "remaining": [
+     "확인 문항을 다시 실행해 현재 코드와 판정 기록의 일치를 확인한다.",
+     "배포 URL에서 Streamlit 질문 및 비교 화면을 재검증한다.",
+     "알려진 데이터·문서 한계를 발표 자료와 보고서에 명시한다."
+    ]
+   },
+   {
+    "name": "movie-combo-agent",
+    "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+    "criterion": "계획",
+    "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+    "next_steps": [
+     "LangGraph/OpenAI 기반 질의-조회-답변 에이전트와 삼중항·경로 출력 화면을 구현한다.",
+     "확인 문항 8건을 전후 그래프에 실행하고 답·오답 원인을 기록한다.",
+     "REPORT.md와 피어리뷰·요약·발표 대본을 작성해 저장소 제출을 확인한다."
+    ],
+    "unverified": "build_graph.py의 산출물(data/graph_before.json, data/graph_after.json, output/schema_diff.csv)은 존재하며 schema_diff.csv에 노드 1,615→1,014, 엣지 2,680→1,724, WORKED_WITH 0→598이 기록되어 있다. visualize.py 실행 결과로 보이는 전후 HTML도 존재하지만, 이 점검에서는 명령을 직접 재실행하지 않았다. GitHub 원격 저장소 공개 여부와 실제 API 키 유출 여부는 파일 목록만으로 확인할 수 없다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "질의부터 답변까지 에이전트 실행",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 질문을 넣으면 조회부터 답변까지 오류 없이 돌고, 화면에 삼중항이나 경로가 보인다.",
+      "note": "폴더에는 build_graph.py와 visualize.py 및 그래프 산출물만 있고 질문 해석·시작 노드 탐색·그래프 조회·LLM 답변·화면을 연결하는 에이전트 소스가 확인되지 않았다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "전후 그래프 인터랙티브 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/output/compare.html",
+      "quote": "<p>반경 1, 노드 상한 80개, 같은 정제 규칙. 두 그래프에 모두 있는 노드는 같은 자리에 있습니다.",
+      "note": "compare.html이 graph_before.html과 graph_after.html을 iframe으로 포함하고 동일 조건과 개수 변화 표를 제공하며, 산출물 HTML이 실제로 존재한다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "확인 문항 8건 직접 판정",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 문항 8건을 전후 에이전트에 넣어 직접 판정하고, 틀린 원인을 적었다.",
+      "note": "8건의 전후 에이전트 실행 결과나 판정·오류 원인 기록 파일이 폴더에서 확인되지 않았다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "GitHub REPORT.md 및 키 제외 제출",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] GitHub 저장소에 실행 코드와 화면 캡처가 담긴 `REPORT.md`가 있고, API 키는 없다.",
+      "note": "REPORT.md나 저장소 제출 흔적은 없고, .env.example에는 키 변수명만 있으나 실제 GitHub 공개·키 부재 여부는 확인되지 않는다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "피어리뷰·요약정리·발표 대본",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 피어리뷰 초안, 요약정리본, 발표 대본을 만들었다.",
+      "note": "해당 문서 파일이 폴더 목록에 없다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 1,
+    "total": 5,
+    "summary": "전후 그래프 비교 화면은 마련됐지만 질의부터 답변까지의 에이전트, 문항 판정, 제출 자료는 아직 마련되지 않았다.",
+    "remaining": [
+     "질의·조회·답변 에이전트와 삼중항·경로 출력 화면을 구현한다.",
+     "확인 문항을 전후 그래프에 실행하고 답과 오류 원인을 기록한다.",
+     "보고서와 피어리뷰·요약·발표 자료를 작성하고 저장소 제출을 확인한다."
+    ]
+   }
+  ],
+  "stray_numbers": []
+ },
+ "log": [
+  "① 기획: 프로젝트 2개로 나눔",
+  "   1. marvel-link-agent (기준: 계획)",
+  "   2. movie-combo-agent (기준: 계획)",
+  "   ② 워커 «marvel-link-agent» 도구 8번, 항목 5개, 18초",
+  "   ② 워커 «movie-combo-agent» 도구 8번, 항목 5개, 17초",
+  "③ 점검: 문제 1건 → marvel-link-agent만 다시 맡김",
+  "   ② 워커 «marvel-link-agent» 도구 7번, 항목 5개, 17초",
+  "③ 점검: 문제 1건이 남았지만 상한에 닿음. 해당 항목은 '확인 안 됨'으로 표시",
+  "④ 종합: 프로젝트 2개를 현황판으로 묶음"
+ ],
+ "tool_calls": 23,
+ "tokens": 87103,
+ "tokens_by_model": {
+  "gpt-5.6-terra": 3073,
+  "gpt-5.6-luna": 84030
+ },
+ "seconds": 47.8
+}

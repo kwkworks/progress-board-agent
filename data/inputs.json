@@ -1,0 +1,30 @@
+{
+  "small": {
+    "title": "작은 것: 과제 1개",
+    "base": "work",
+    "paths": ["04.프롬프트 엔지니어링"],
+    "human_split": ["04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링"],
+    "human_note": "프로젝트가 하나라 나눌 일이 없다. PDF 교재는 프로젝트가 아니다."
+  },
+  "medium": {
+    "title": "중간 것: 비슷한 프로젝트 2개",
+    "base": "work",
+    "paths": ["06.에이전트 팀 꾸리기"],
+    "human_split": ["06.에이전트 팀 꾸리기/marvel-link-agent", "06.에이전트 팀 꾸리기/movie-combo-agent"],
+    "human_note": "둘 다 PRD에 완료 기준이 있다. 구조가 비슷해 근거가 섞이기 쉽다. 수업 노트북은 프로젝트가 아니다."
+  },
+  "large": {
+    "title": "큰 것: 서로 다른 프로젝트 6개",
+    "base": "work",
+    "paths": ["03_06.실습_회의 받아쓰기", "04.프롬프트 엔지니어링", "06.에이전트 팀 꾸리기", "해커톤/office-reset", "해커톤/stretch-content-candidates"],
+    "human_split": ["03_06.실습_회의 받아쓰기", "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링", "06.에이전트 팀 꾸리기/marvel-link-agent", "06.에이전트 팀 꾸리기/movie-combo-agent", "해커톤/office-reset", "해커톤/stretch-content-candidates"],
+    "human_note": "계획 문서가 있는 것과 없는 것이 섞여 있어 재는 기준도 프로젝트마다 달라야 한다."
+  },
+  "sample": {
+    "title": "저장소에 든 연습용 프로젝트 2개",
+    "base": "sample",
+    "paths": ["."],
+    "human_split": ["할일앱", "독서기록봇"],
+    "human_note": "다른 컴퓨터에서도 돌려 볼 수 있게 만든 가짜 프로젝트다. 장보기 메모는 프로젝트가 아니다."
+  }
+}

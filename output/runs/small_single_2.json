@@ -1,0 +1,135 @@
+{
+ "kind": "single",
+ "base": "work",
+ "paths": [
+  "04.프롬프트 엔지니어링"
+ ],
+ "budget": 12,
+ "tasks": [
+  {
+   "name": "컨텍스트 엔지니어링 규칙 파일 실험",
+   "path": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+   "criterion": "공통 단계",
+   "plan_doc": "",
+   "brief": "안내판(CLAUDE.md)이 요청별 규칙 파일을 선택하게 하는 구성과, 안내판 없는 복사본의 비교·재시험 기록을 확인한다."
+  }
+ ],
+ "board": {
+  "headline": "규칙 파일 실험의 설계·구현·검증·문서화는 완료되었고, 외부 제출 여부는 확인되지 않았다.",
+  "projects": [
+   {
+    "name": "컨텍스트 엔지니어링 규칙 파일 실험",
+    "path": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+    "criterion": "공통 단계",
+    "plan_doc": "",
+    "next_steps": [
+     "실제 요청별 대화 로그 또는 캡처를 결과물에 추가한다.",
+     "안내판 없는 복사본의 재시험 결과를 보강한다.",
+     "저장소 공개 또는 과제 제출 링크를 남긴다."
+    ],
+    "unverified": "Claude Code에서의 실제 파일 읽기와 응답 결과는 README의 기록으로만 확인했으며, 원본 대화 로그는 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "기획",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+      "quote": "이 폴더는 내 업무를 도와 달라고 할 때 쓰는 작업 공간입니다.",
+      "note": "작업 공간의 목적과 요청별 동작 구성이 정의되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "구현",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+      "quote": "| 게임 아이디어를 기획서·요약으로 정리해 달라는 요청 | `rules/game-brief.md` |",
+      "note": "안내판이 요청 상황을 규칙 파일에 연결하고, 해당 규칙 파일도 작성되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "실행 확인",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/README.md",
+      "quote": "- 재시험(원본, 요청 1만): 읽기 O(`game-brief.md`), 규칙 O(`[초안]` 시작, 항목 3개, [초안] 포함 4줄) → 통과.",
+      "note": "규칙 수정 뒤 원본 요청을 다시 시험해 통과한 기록이 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "문서",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/README.md",
+      "quote": "## 1. 원본/복사본 요청별 기록 (읽기 O/X, 규칙 준수 O/X)",
+      "note": "원본·복사본의 요청별 결과와 규칙 준수 여부를 문서화했다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "배포, 공유 또는 저장소 공개 등 외부 전달 흔적을 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 4,
+    "total": 5,
+    "summary": "안내판과 규칙 파일을 연결한 실험은 검증 및 문서화까지 마쳤으며, 외부 전달 흔적은 확인되지 않았다.",
+    "remaining": [
+     "실제 요청별 대화 로그 또는 캡처를 결과물에 추가한다.",
+     "안내판 없는 복사본의 재시험 결과를 보강한다.",
+     "저장소 공개 또는 과제 제출 링크를 남긴다."
+    ]
+   }
+  ],
+  "stray_numbers": []
+ },
+ "error": "",
+ "trace": [
+  {
+   "tool": "list_files",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+   "chars": 312
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/README.md",
+   "chars": 1286
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+   "chars": 269
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/rules/game-brief.md",
+   "chars": 120
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/rules/term-explain.md",
+   "chars": 94
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice-no-guide/rules/game-brief.md",
+   "chars": 104
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice-no-guide/rules/term-explain.md",
+   "chars": 94
+  }
+ ],
+ "tool_calls": 7,
+ "tokens": 8439,
+ "tokens_by_model": {
+  "gpt-5.6-terra": 8439
+ },
+ "seconds": 20.4
+}

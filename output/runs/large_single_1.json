@@ -1,0 +1,645 @@
+{
+ "kind": "single",
+ "base": "work",
+ "paths": [
+  "03_06.실습_회의 받아쓰기",
+  "04.프롬프트 엔지니어링",
+  "06.에이전트 팀 꾸리기",
+  "해커톤/office-reset",
+  "해커톤/stretch-content-candidates"
+ ],
+ "budget": 48,
+ "tasks": [
+  {
+   "name": "회의 받아쓰기 실습",
+   "path": "03_06.실습_회의 받아쓰기",
+   "criterion": "계획",
+   "plan_doc": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+   "brief": "사람끼리 녹음과 용어 포함 재측정을 우선 확인한다."
+  },
+  {
+   "name": "컨텍스트 엔지니어링 규칙 실습",
+   "path": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+   "criterion": "공통 단계",
+   "plan_doc": "",
+   "brief": "원본·복사본 비교시험의 원자료와 공유 여부를 확인한다."
+  },
+  {
+   "name": "마블 영화 연결고리 에이전트",
+   "path": "06.에이전트 팀 꾸리기/marvel-link-agent",
+   "criterion": "계획",
+   "plan_doc": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+   "brief": "남은 오답 두 건을 재현하고 공개 데모의 실제 실행을 점검한다."
+  },
+  {
+   "name": "감독·배우 콤비 탐색 에이전트",
+   "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+   "criterion": "계획",
+   "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+   "brief": "에이전트·평가·보고서·발표 자료를 완료 기준대로 구현한다."
+  },
+  {
+   "name": "office-reset",
+   "path": "해커톤/office-reset",
+   "criterion": "계획",
+   "plan_doc": "해커톤/office-reset/PRD.md",
+   "brief": "리뷰 대기 기능을 통합 시험하고 알림·모바일·배포 동작을 점검한다."
+  },
+  {
+   "name": "스트레칭 콘텐츠 후보",
+   "path": "해커톤/stretch-content-candidates",
+   "criterion": "공통 단계",
+   "plan_doc": "",
+   "brief": "확정 동작을 공용 저장소에 전달하고 남은 책 대조를 끝낸다."
+  }
+ ],
+ "board": {
+  "headline": "여러 실습과 해커톤 작업에서 구현·검증 산출물이 마련됐으며, 재측정·평가·리뷰·공유 작업이 남아 있다.",
+  "projects": [
+   {
+    "name": "회의 받아쓰기 실습",
+    "path": "03_06.실습_회의 받아쓰기",
+    "criterion": "계획",
+    "plan_doc": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+    "next_steps": [
+     "사람끼리 3~10분 녹음하기",
+     "사내 용어·제품 코드 포함해 재측정하기",
+     "성찰 질문 작성하기"
+    ],
+    "unverified": "실제 사람끼리 녹음의 실행 결과는 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "한국어 2인 이상 음성 3~10분",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/실습결과_정리.md",
+      "quote": "- 직접 녹음(○○ 역 15줄, 휴대폰, 팔 길이 거리) + Windows 한국어 합성 음성(○○ 역 14줄)을 번갈아 합친 2인 회의, 3분 28초 (`audio/meeting.wav`)",
+      "note": "2인 3분 28초 녹음 결과가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "앞 30초 정답 만들기",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/실습결과_정리.md",
+      "quote": "## 2. 정답 30초 (0~30.4초, 대사 1~4번)",
+      "note": "정답 구간이 기록돼 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "1단계 faster-whisper small 받아쓰기",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/transcribe.py",
+      "quote": "    ap.add_argument(\"--model\", default=\"small\")",
+      "note": "small 모델 전사 코드가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "2단계 설정 하나씩 바꿔 CER 비교",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/실습결과_정리.md",
+      "quote": "| 기준 ×3 | small · CPU | 9.8% | 7.3% | 11.2초 | 세 번 모두 같음 |",
+      "note": "CER 비교 결과가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "3단계 5항목 프롬프트로 회의록",
+      "status": "끝남",
+      "evidence_file": "03_06.실습_회의 받아쓰기/실습결과_정리.md",
+      "quote": "- **강의 프롬프트(B):** 의심 구간 13곳을 원문 그대로 시각과 함께 표시.",
+      "note": "회의록 프롬프트 결과가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "진짜 사람끼리 녹음으로 다시 재기",
+      "status": "안 함",
+      "evidence_file": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+      "quote": "| **진짜 사람끼리 녹음으로 다시 재기** (p18, p20) | ❌ 합성 음성은 \"인식하기 쉬운 조건\"이라 업무 기대치로 쓰면 안 된다고 경고 |",
+      "note": "체크리스트에서 미완료다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "사내 용어·제품 코드·영어 약어 일부러 말해 보기",
+      "status": "안 함",
+      "evidence_file": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+      "quote": "| **사내 용어·제품 코드·영어 약어 일부러 말해 보기** (p22) | ❌ |",
+      "note": "체크리스트에서 미완료다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 5,
+    "total": 7,
+    "summary": "",
+    "remaining": [
+     "사람끼리 3~10분 녹음하기",
+     "사내 용어·제품 코드 포함해 재측정하기",
+     "성찰 질문 작성하기"
+    ]
+   },
+   {
+    "name": "컨텍스트 엔지니어링 규칙 실습",
+    "path": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+    "criterion": "공통 단계",
+    "plan_doc": "",
+    "next_steps": [
+     "비안내판 복사본 시험 원자료 정리",
+     "추가 요청으로 규칙 적용 재시험",
+     "공유 위치 결정"
+    ],
+    "unverified": "외부 공유·제출 흔적은 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "기획",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/README.md",
+      "quote": "내가 Claude Code에 자주 맡기는 일 2가지(게임 아이디어 기획 요약, 용어 설명)를 `rules/`에 규칙 파일로 두고,",
+      "note": "대상 업무와 규칙 방식이 정리돼 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "구현",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+      "quote": "| 게임 아이디어를 기획서·요약으로 정리해 달라는 요청 | `rules/game-brief.md` |",
+      "note": "요청-규칙 연결이 구현돼 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "실행 확인",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/README.md",
+      "quote": "- 재시험(원본, 요청 1만): 읽기 O(`game-brief.md`), 규칙 O(`[초안]` 시작, 항목 3개, [초안] 포함 4줄) → 통과.",
+      "note": "재시험 통과가 기록돼 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "문서",
+      "status": "끝남",
+      "evidence_file": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/README.md",
+      "quote": "## 1. 원본/복사본 요청별 기록 (읽기 O/X, 규칙 준수 O/X)",
+      "note": "검증 기록 문서가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "공유 흔적을 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 4,
+    "total": 5,
+    "summary": "",
+    "remaining": [
+     "비안내판 복사본 시험 원자료 정리",
+     "추가 요청으로 규칙 적용 재시험",
+     "공유 위치 결정"
+    ]
+   },
+   {
+    "name": "마블 영화 연결고리 에이전트",
+    "path": "06.에이전트 팀 꾸리기/marvel-link-agent",
+    "criterion": "계획",
+    "plan_doc": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+    "next_steps": [
+     "6·7번 오답 원인 수정",
+     "8문항 재실행",
+     "공개 데모 접속 점검"
+    ],
+    "unverified": "외부 데모의 현재 접속·동작은 도구로 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "Character·Item 노드 스키마 변경",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "| 노드 | `Film`, `Person` | `Film`, `Person`, **`Character`**, **`Item`** |",
+      "note": "변경 스키마가 보고됐다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "전후 그래프 시각화 비교",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "![전후 비교](output/compare_ironman.png)",
+      "note": "비교 산출물이 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "LangGraph 에이전트 구현",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+      "quote": "agent = st.cache_resource(build_agent)",
+      "note": "앱이 에이전트를 생성한다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "확인 문항으로 전후 에이전트 점검",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "| | | | **정답 수** | **5/8** | **6/8** |",
+      "note": "전후 판정 결과가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "공개 데모 배포",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+      "quote": "**[데모 써 보기](https://marvel-link-agent-pbzu8dhorvukzpyvmcrldl.streamlit.app/)** (접속 한 번에 10번까지 물을 수 있습니다.)",
+      "note": "공개 데모 주소가 있다.",
+      "shown": "확인 안 됨",
+      "problems": [
+       "«공개 데모 배포» 인용한 문장이 파일에 없음: **[데모 써 보기](https://marvel-link-agent-pbzu8dhorvukzpyvmcrldl"
+      ]
+     }
+    ],
+    "done": 4,
+    "total": 5,
+    "summary": "",
+    "remaining": [
+     "6·7번 오답 원인 수정",
+     "8문항 재실행",
+     "공개 데모 접속 점검"
+    ]
+   },
+   {
+    "name": "감독·배우 콤비 탐색 에이전트",
+    "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+    "criterion": "계획",
+    "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+    "next_steps": [
+     "에이전트와 데모 화면 구현",
+     "8문항 전후 평가",
+     "REPORT·피어리뷰·발표 자료 작성"
+    ],
+    "unverified": "그래프 HTML의 브라우저 렌더링은 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "질문부터 답변까지 동작하는 에이전트와 화면",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 질문을 넣으면 조회부터 답변까지 오류 없이 돌고, 화면에 삼중항이나 경로가 보인다.",
+      "note": "완료 기준이 미체크다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "전후 그래프 인터랙티브 HTML 비교와 개수 기록",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/output/compare.html",
+      "quote": "",
+      "note": "비교 HTML 산출물이 있다.",
+      "shown": "확인 안 됨",
+      "problems": [
+       "«전후 그래프 인터랙티브 HTML 비교와 개수 기록» 근거 문장이 비어 있음"
+      ]
+     },
+     {
+      "name": "8개 문항 전후 판정과 원인 기록",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 문항 8건을 전후 에이전트에 넣어 직접 판정하고, 틀린 원인을 적었다.",
+      "note": "완료 기준이 미체크다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "실행 코드·화면 캡처가 담긴 REPORT.md 공개",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] GitHub 저장소에 실행 코드와 화면 캡처가 담긴 `REPORT.md`가 있고, API 키는 없다.",
+      "note": "완료 기준이 미체크다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "피어리뷰·요약정리본·발표 대본",
+      "status": "안 함",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+      "quote": "- [ ] 피어리뷰 초안, 요약정리본, 발표 대본을 만들었다.",
+      "note": "완료 기준이 미체크다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 0,
+    "total": 5,
+    "summary": "",
+    "remaining": [
+     "에이전트와 데모 화면 구현",
+     "8문항 전후 평가",
+     "REPORT·피어리뷰·발표 자료 작성"
+    ]
+   },
+   {
+    "name": "office-reset",
+    "path": "해커톤/office-reset",
+    "criterion": "계획",
+    "plan_doc": "해커톤/office-reset/PRD.md",
+    "next_steps": [
+     "알림 PR 리뷰·병합",
+     "완료·통계·빡침 화면 병합",
+     "모바일 통합 테스트"
+    ],
+    "unverified": "배포 주소의 현재 동작 및 빌드 실행은 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "온보딩과 브라우저 기반 설정 저장",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "| 공통 뼈대·메인·온보딩 | ○○ | (병합 완료) | `src/pages/Main.jsx`, `Onboarding.jsx`, `src/components/*`, `src/lib/router.js`, `storage.js`, `config.js` | 화면 6개 이동, 디자인 기준 | 완료 (#5) |",
+      "note": "작업 단위가 완료로 기록됐다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "업무 타이머와 스트레칭 알림",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "| 알림 일정·발송 | ○○ | `feature/timer-notification` | `src/lib/alerts.js`, `alertTimes.js`, `schedule.js`, `settings.js`, `src/components/AlertBanner.jsx`, `NotificationPermission.jsx`, `WorkTimeSettings.jsx` (공통 `App.jsx`, `config.js`는 필요한 줄만) | 정해진 시각에 알림이 뜨고, 누르면 `#/stretch?from=notification`으로 이동 | PR #8 리뷰 대기 |",
+      "note": "PR 리뷰 대기 상태다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "부위별 스트레칭·수동 전환·호흡",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/src/pages/Stretch.jsx",
+      "quote": "// 흐름: (알림으로 들어오면 큰 시작 버튼) → 동작 ROUTINE_MOVE_COUNT개(영상이 한 바퀴 돌고 음성이 끝나면 5초 카운트, \"다음\" 버튼)",
+      "note": "루틴 흐름 코드가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "동작 영상·음성·배경음악",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "| 영상 재생·음성·BGM | ○○ | `feature/voice-move-name` | `src/components/StretchVideo.jsx`, `StretchVideo.css`, `src/lib/voice.js`, `src/lib/bgm.js`, `public/videos/`, `public/audio/`, `src/video-test/`, `video-test.html` | 영상이 재생되고 없으면 대체 안내, 소리 설정 반영. 음성은 동작 이름만 읽는다(카운트다운 음성 제거). BGM은 스트레칭(동작·호흡 단계)과 빡침 명상 화면에서 작게 반복 재생. 영상 한 바퀴(`onLoop`)·음성 읽기 끝(`onEnd`) 선택 신호 | PR 리뷰 대기 (#11, #15, #18 병합. 이번 PR: 동작 이름 읽기 사용법, `onLoop`·`onEnd` 추가) |",
+      "note": "현재 PR이 리뷰 대기다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "하루 완성 배지와 개인 통계",
+      "status": "진행 중",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "| 완료·통계·빡침 화면 | ○○ | `feature/complete-screen` | `src/pages/Complete.jsx`, `Stats.jsx`, `Calm.jsx`와 각 `.css` | 완료 화면에 배지 표시, 통계 유지, 빡침 화면 진입·복귀 | 작업 중 (push됨, PR 전) |",
+      "note": "작업 중으로 기록됐다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "HTTPS 배포",
+      "status": "끝남",
+      "evidence_file": "해커톤/office-reset/WORK_UNITS.md",
+      "quote": "| 배포 | ○○ | `chore/deploy` | 배포 설정 (공통 파일이라 팀 합의 후) | HTTPS 주소에서 작동 | 완료 (2026-11-25, Vercel). 주소: https://office-reset-seven.vercel.app . `main`에 병합되면 자동으로 다시 배포된다. 공통 파일(`vite.config.js`, `package.json` 등)은 바꾸지 않았다 |",
+      "note": "Vercel 배포 완료 기록이 있다.",
+      "shown": "끝남",
+      "problems": []
+     }
+    ],
+    "done": 3,
+    "total": 6,
+    "summary": "",
+    "remaining": [
+     "알림 PR 리뷰·병합",
+     "완료·통계·빡침 화면 병합",
+     "모바일 통합 테스트"
+    ]
+   },
+   {
+    "name": "스트레칭 콘텐츠 후보",
+    "path": "해커톤/stretch-content-candidates",
+    "criterion": "공통 단계",
+    "plan_doc": "",
+    "next_steps": [
+     "어깨·손목 책 대조",
+     "동작 수 최종 확정",
+     "공용 저장소에 전달"
+    ],
+    "unverified": "각 동작 출처의 외부 사실 확인은 하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "기획",
+      "status": "끝남",
+      "evidence_file": "해커톤/stretch-content-candidates/README.md",
+      "quote": "- 대상 부위: 목, 어깨, 손목, 허리 (사무실에서 앉아서)",
+      "note": "대상 범위가 정리돼 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "구현",
+      "status": "끝남",
+      "evidence_file": "해커톤/stretch-content-candidates/stretches.json",
+      "quote": "  \"_comment\": \"스트레칭 동작 데이터 (○○ 담당). 1차 12개(status active), 예비 4개(status reserve). 프롬프트는 포함하지 않음. 영상 파일명은 id + .mp4\",",
+      "note": "동작 데이터가 작성돼 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "실행 확인",
+      "status": "진행 중",
+      "evidence_file": "해커톤/stretch-content-candidates/README.md",
+      "quote": "- 상태: 목 4개 확정, 어깨·손목은 책 대조 후 4개로 축소 예정, 허리 4개",
+      "note": "일부 부위 대조가 예정 상태다.",
+      "shown": "진행 중",
+      "problems": []
+     },
+     {
+      "name": "문서",
+      "status": "끝남",
+      "evidence_file": "해커톤/stretch-content-candidates/README.md",
+      "quote": "- AI 입력용 동작 명세(3D 캐릭터 영상 제작용): [목](동작_명세_목_AI용.md), [어깨](동작_명세_어깨_AI용.md), [손목](동작_명세_손목_AI용.md), [허리](동작_명세_허리_AI용.md)",
+      "note": "부위별 명세 문서가 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "제출",
+      "status": "안 함",
+      "evidence_file": "해커톤/stretch-content-candidates/README.md",
+      "quote": "팀 공용 저장소에는 아직 올리지 않았습니다.",
+      "note": "공유가 아직 이뤄지지 않았다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 3,
+    "total": 5,
+    "summary": "",
+    "remaining": [
+     "어깨·손목 책 대조",
+     "동작 수 최종 확정",
+     "공용 저장소에 전달"
+    ]
+   }
+  ],
+  "stray_numbers": []
+ },
+ "error": "",
+ "trace": [
+  {
+   "tool": "list_files",
+   "arg": "03_06.실습_회의 받아쓰기",
+   "chars": 621
+  },
+  {
+   "tool": "list_files",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent",
+   "chars": 1798
+  },
+  {
+   "tool": "list_files",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링",
+   "chars": 312
+  },
+  {
+   "tool": "list_files",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent",
+   "chars": 1220
+  },
+  {
+   "tool": "list_files",
+   "arg": "해커톤/office-reset",
+   "chars": 3349
+  },
+  {
+   "tool": "list_files",
+   "arg": "해커톤/stretch-content-candidates",
+   "chars": 244
+  },
+  {
+   "tool": "read_file",
+   "arg": "03_06.실습_회의 받아쓰기/강의06_도구_체크리스트.md",
+   "chars": 1807
+  },
+  {
+   "tool": "read_file",
+   "arg": "03_06.실습_회의 받아쓰기/실습결과_정리.md",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+   "chars": 3838
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/office-reset/PRD.md",
+   "chars": 3751
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/office-reset/WORK_UNITS.md",
+   "chars": 4838
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/stretch-content-candidates/README.md",
+   "chars": 442
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/office-reset/README.md",
+   "chars": 1918
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/stretch-content-candidates/루틴_흐름_결정사항.md",
+   "chars": 1174
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/README.md",
+   "chars": 1286
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/CLAUDE.md",
+   "chars": 269
+  },
+  {
+   "tool": "read_file",
+   "arg": "04.프롬프트 엔지니어링/과제_컨텍스트엔지니어링/my-work-practice/rules/game-brief.md",
+   "chars": 120
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/build_graph.py",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/visualize.py",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/office-reset/src/pages/Stretch.jsx",
+   "chars": 6024
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/office-reset/src/pages/Complete.jsx",
+   "chars": 4711
+  },
+  {
+   "tool": "read_file",
+   "arg": "해커톤/stretch-content-candidates/stretches.json",
+   "chars": 6024
+  },
+  {
+   "tool": "read_file",
+   "arg": "03_06.실습_회의 받아쓰기/transcribe.py",
+   "chars": 2625
+  },
+  {
+   "tool": "read_file",
+   "arg": "03_06.실습_회의 받아쓰기/live_app.pyw",
+   "chars": 6024
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+   "chars": 6023
+  }
+ ],
+ "tool_calls": 27,
+ "tokens": 139011,
+ "tokens_by_model": {
+  "gpt-5.6-terra": 139011
+ },
+ "seconds": 119.3
+}

@@ -1,0 +1,165 @@
+{
+ "kind": "single",
+ "base": "work",
+ "paths": [
+  "06.에이전트 팀 꾸리기"
+ ],
+ "budget": 24,
+ "tasks": [
+  {
+   "name": "감독·배우 콤비 탐색 에이전트",
+   "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+   "criterion": "계획",
+   "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+   "brief": "완료 기준 5개 중 전후 그래프 비교 산출물만 완료되어 있으며, 질의 에이전트·점검·보고/발표 문서는 아직 없는지 확인했다."
+  }
+ ],
+ "board": {
+  "headline": "전후 그래프 비교와 변화 기록은 마련됐지만, 질의 응답 에이전트와 검증·공개 문서 작업은 남아 있다.",
+  "projects": [
+   {
+    "name": "감독·배우 콤비 탐색 에이전트",
+    "path": "06.에이전트 팀 꾸리기/movie-combo-agent",
+    "criterion": "계획",
+    "plan_doc": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+    "next_steps": [
+     "LangGraph 기반 질의·조회·답변 흐름과 화면을 구현한다.",
+     "기대 결과를 원문으로 정한 8개 문항을 전후 그래프에 실행하고 판정 결과와 오답 원인을 저장한다.",
+     "REPORT.md, 피어리뷰 초안, 요약정리본, 발표 대본을 만들고 실행 코드·캡처와 함께 공개 준비를 한다."
+    ],
+    "unverified": "압축 원천 데이터 내부 및 외부 GitHub 원격 저장소는 확인하지 못했다.",
+    "failed": "",
+    "items": [
+     {
+      "name": "질문을 넣으면 조회부터 답변까지 오류 없이 돌고, 화면에 삼중항이나 경로가 보인다.",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "루트와 output에서 그래프 생성·시각화 파일만 확인되며 질문을 받아 답하는 에이전트 또는 데모 앱 산출물은 확인되지 않았다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "전후 그래프를 같은 조건의 인터랙티브 HTML로 비교하고, 개수 변화를 기록했다.",
+      "status": "끝남",
+      "evidence_file": "06.에이전트 팀 꾸리기/movie-combo-agent/output/compare.html",
+      "quote": "<div class=\"legend\"><span class=\"key\"><i style=\"background:#257de0;border-radius:50%\"></i>인물</span><span class=\"key\"><i style=\"background:#9a9a9a;\"></i>영화</span><span class=\"key\"><i style=\"background:#00b894;clip-path:polygon(50% 0,100% 100%,0 100%)\"></i>시상식</span><span class=\"key\"><i class=\"line\" style=\"background:#f47230\"></i>WORKED_WITH (굵을수록 여러 편)</span><span class=\"key\"><i class=\"line thin\" style=\"background:#c9c9c9\"></i>기존 관계</span></div><div class=\"panels\"><section><h2>바꾸기 전</h2><p>노드 51개, 엣지 69개</p><iframe src=\"graph_before.html\" title=\"바꾸기 전 그래프\"></iframe></section><section><h2>바꾼 후</h2><p>노드 29개, 엣지 43개</p><iframe src=\"graph_after.html\" title=\"바꾼 후 그래프\"></iframe></section></div>",
+      "note": "비교 HTML이 전후 인터랙티브 그래프를 iframe으로 함께 제공하고, schema_diff.csv에 전체 항목별 변화도 기록되어 있다.",
+      "shown": "끝남",
+      "problems": []
+     },
+     {
+      "name": "문항 8건을 전후 에이전트에 넣어 직접 판정하고, 틀린 원인을 적었다.",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "질의 에이전트와 문항 실행 결과·판정 파일을 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "GitHub 저장소에 실행 코드와 화면 캡처가 담긴 `REPORT.md`가 있고, API 키는 없다.",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "실행 코드와 비교 캡처는 있으나 프로젝트 루트에 REPORT.md는 확인되지 않았다.",
+      "shown": "안 함",
+      "problems": []
+     },
+     {
+      "name": "피어리뷰 초안, 요약정리본, 발표 대본을 만들었다.",
+      "status": "안 함",
+      "evidence_file": "",
+      "quote": "",
+      "note": "프로젝트 및 하위 폴더 목록에서 피어리뷰·요약정리·발표 대본 문서를 확인하지 못했다.",
+      "shown": "안 함",
+      "problems": []
+     }
+    ],
+    "done": 1,
+    "total": 5,
+    "summary": "",
+    "remaining": [
+     "LangGraph 기반 질의·조회·답변 흐름과 화면을 구현한다.",
+     "기대 결과를 원문으로 정한 8개 문항을 전후 그래프에 실행하고 판정 결과와 오답 원인을 저장한다.",
+     "REPORT.md, 피어리뷰 초안, 요약정리본, 발표 대본을 만들고 실행 코드·캡처와 함께 공개 준비를 한다."
+    ]
+   }
+  ],
+  "stray_numbers": []
+ },
+ "error": "",
+ "trace": [
+  {
+   "tool": "list_files",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent",
+   "chars": 1798
+  },
+  {
+   "tool": "list_files",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent",
+   "chars": 1220
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/PRD.md",
+   "chars": 3838
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/REPORT.md",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/build_graph.py",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/PRD.md (6000자부터)",
+   "chars": 1843
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/visualize.py",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/output/check_results.csv",
+   "chars": 3137
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/app.py",
+   "chars": 6023
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/output/schema_diff.csv",
+   "chars": 235
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/marvel-link-agent/docs/피어리뷰.md",
+   "chars": 1446
+  },
+  {
+   "tool": "read_file",
+   "arg": "06.에이전트 팀 꾸리기/movie-combo-agent/output/compare.html",
+   "chars": 2376
+  }
+ ],
+ "tool_calls": 13,
+ "tokens": 58645,
+ "tokens_by_model": {
+  "gpt-5.6-terra": 58645
+ },
+ "seconds": 51.2
+}

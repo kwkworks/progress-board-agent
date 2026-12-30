@@ -1,0 +1,7 @@
+langchain>=1
+langchain-openai>=1
+langgraph>=1
+pydantic>=2
+python-dotenv>=1
+streamlit>=1.60
+altair>=5
